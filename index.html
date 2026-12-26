@@ -2765,7 +2765,7 @@ const IST = '+05:30';
 const LOGIN_AT = new Date(`${EXAM_DAY}T09:40:00${IST}`).getTime();
 const READING_AT = new Date(`${EXAM_DAY}T09:45:00${IST}`).getTime();
 const WRITING_AT = new Date(`${EXAM_DAY}T10:00:00${IST}`).getTime();
-const WRITING_END = new Date(`${EXAM_DAY}T13:00:00${IST}`).getTime();
+const WRITING_END = new Date(`${EXAM_DAY}T12:00:00${IST}`).getTime();
 const MANUAL_SUBMIT_AT = new Date(`${EXAM_DAY}T11:00:00${IST}`).getTime();
 const STORE = 'nexus2026_dec20_v1_';
 const LOCK = 'nexus2026_dec20_lock_';
@@ -2791,7 +2791,7 @@ function closePortal() {
   if (!panel) {
     panel = document.createElement('section');
     panel.id='closedPanel'; panel.className='panel';
-    panel.innerHTML='<div class="eyebrow">OFFICIAL EXAMINATION STATUS</div><h2>EXAMINATION PORTAL CLOSED</h2><p>THE SCHEDULED EXAMINATION WINDOW HAS ENDED. ALL CANDIDATE LOGIN, DASHBOARD, QUESTION PAPER AND RESPONSE SERVICES ARE NOW DISABLED.</p><p class="small">THE PORTAL IS NO LONGER ACCEPTING ACCESS OR SUBMISSIONS.</p>';
+    panel.innerHTML='<div class="eyebrow">OFFICIAL EXAMINATION STATUS</div><h2>EXAMINATION PORTAL CLOSED</h2><p>THE EXAMINATION WINDOW HAS ENDED. ALL THE CANDIDATE LOGIN, DASHBOARD, QUESTION PAPER AND RESPONSE SERVICES ARE NOW DISABLED. YOUR RESPONSE WILL BE SUBMITTED AUTOMATICALLY TO THE CISCE SERVER DATABASE AFTER THE EXAMINATION TIMER ENDS INCASE YOU HAVE NOT SUBMITTED IT MANUALLY.</p><p class="small">THE PORTAL IS NO LONGER ACCEPTING ACCESS OR SUBMISSIONS.</p>';
     document.body.append(panel);
   }
   panel.classList.remove('hidden');
