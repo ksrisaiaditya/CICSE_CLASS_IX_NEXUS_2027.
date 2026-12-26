@@ -1,446 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=database-width, initial-scale=0.5, viewport-fit=cover" name="viewport"/>
-  <title>
-   CISCE CLASS – IX NEXUS [TEST – II] EXAMINATION  | 2027
-  </title>
-  <style>
-   :root {
-    --navy:#101a35;
-    --blue:#254a87;
-    --gold:#e3b85f;
-    --paper:#f3f6fc;
-    --ink:#182238;
-    --muted:#66738b;
-    --green:#12805c;
-    --red:#b42318;
-    --line:#dce3ef;
-    --white:#fff;
-    --glow:rgba(37,74,135,.16)
-}
-* {
-    box-sizing:border-box
-}
-html {
-    scroll-behavior:smooth
-}
-body {
-    margin:0;
-    background:radial-gradient(circle at 8% 0%,#e4ecfb 0,transparent 34%),radial-gradient(circle at 100% 12%,#fff1d6 0,transparent 25%),var(--paper);
-    color:var(--ink);
-    font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
-    line-height:1.55;
-    min-height:100vh
-}
-header {
-    position:relative;
-    overflow:hidden;
-    background:linear-gradient(120deg,#0c1530 0%,#1d376a 55%,#315aa0 100%);
-    color:gold;
-    padding:34px 16px 28px;
-    text-align:center;
-    border-bottom:10px solid var(--gold);
-    box-shadow:0 12px 32px #101d3a22
-}
-header:before,header:after {
-    content:"";
-    position:absolute;
-    border:50px solid #ffffff20;
-    border-radius:100%;
-    pointer-events:none
-}
-header:before {
-    width:260px;
-    height:260px;
-    top:-180px;
-    left:-60px
-}
-header:after {
-    width:320px;
-    height:320px;
-    right:-140px;
-    bottom:-240px
-}
-header h1 {
-    position:relative;
-    font-size:clamp(19px,3.2vw,30px);
-    line-height:1.25;
-    margin:0 0 10px;
-    letter-spacing:.8px;
-    font-weight:950
-}
-header p {
-    position:relative;
-    margin:5px;
-    font-size:18px;
-    letter-spacing:1.5px;
-    font-weight:1000;
-    color:gold
-}
-header k {
-    position:relative;
-    margin:5px;
-    font-size:14px;
-    letter-spacing:1.5px;
-    font-weight:1000;
-    color:white
-}
-header p:last-child {
-    display:inline-block;
-    margin-top:13px;
-    padding:8px 13px;
-    border:1px solid #ffffff35;
-    border-radius:30px;
-    background:#ffffff0d
-}
-.wrap {
-    max-width:980px;
-    margin:26px auto;
-    padding:0 14px
-}
-.panel,.examcard {
-    background:rgba(255,255,255,.96);
-    border:1px solid #d9e1ef;
-    border-radius:18px;
-    padding:clamp(18px,4vw,30px);
-    box-shadow:0 12px 35px #15284b0b;
-    margin-bottom:18px;
-    backdrop-filter:blur(8px)
-}
-.panel h2 {
-    margin:8px 0 12px;
-    font-size:clamp(21px,3vw,28px);
-    letter-spacing:-.4px
-}
-.hidden {
-    display:none!important
-}
-.eyebrow {
-    display:flex;
-    align-items:center;
-    gap:9px;
-    color:#51617e;
-    font-size:11px;
-    font-weight:850;
-    letter-spacing:1.5px;
-    text-transform:uppercase
-}
-.eyebrow:before {
-    content:"";
-    display:inline-block;
-    width:22px;
-    height:10px;
-    background:var(--gold);
-    border-radius:5px
-}
-.timer {
-    font-size:clamp(36px,8vw,58px);
-    font-weight:900;
-    letter-spacing:1px;
-    color:var(--navy);
-    font-variant-numeric:tabular-nums;
-    margin:14px 0
-}
-.notice {
-    background:linear-gradient(115deg,#fff8e8,#fffdf7);
-    border:1px solid #f1dfb8;
-    border-left:5px solid var(--gold);
-    padding:15px 17px;
-    border-radius:12px;
-    line-height:1.7;
-    font-size:14px
-}
-.row {
-    display:flex;
-    gap:12px;
-    flex-wrap:wrap
-}
-.row>* {
-    flex:1;
-    min-width:180px
-}
-label {
-    display:block;
-    font-size:12px;
-    font-weight:800;
-    letter-spacing:.45px;
-    margin:14px 0 7px;
-    color:#34415a
-}
-input,textarea {
-    width:100%;
-    padding:13px 14px;
-    border:1px solid #c8d2e2;
-    border-radius:10px;
-    font:inherit;
-    color:var(--ink);
-    background:#fbfcff;
-    outline:none;
-    transition:border-color .2s,box-shadow .2s
-}
-input:focus,textarea:focus {
-    border-color:#4b72b8;
-    box-shadow:0 0 0 4px var(--glow);
-    background:white
-}
-textarea {
-    min-height:180px;
-    resize:vertical
-}
-button {
-    border:1px solid transparent;
-    border-radius:10px;
-    padding:12px 17px;
-    font:inherit;
-    font-size:12px;
-    letter-spacing:.4px;
-    font-weight:850;
-    cursor:pointer;
-    background:linear-gradient(135deg,var(--blue),#315ca4);
-    color:white;
-    box-shadow:0 5px 13px #254a8724;
-    transition:transform .15s,box-shadow .15s,filter .15s
-}
-button:hover:not(:disabled) {
-    transform:translateY(-1px);
-    box-shadow:0 8px 18px #254a8730;
-    filter:brightness(1.04)
-}
-button:active:not(:disabled) {
-    transform:translateY(0)
-}
-button:disabled {
-    opacity:.48;
-    cursor:not-allowed;
-    box-shadow:none
-}
-.secondary {
-    background:#eef2f9;
-    color:var(--navy);
-    border-color:#dbe3f0;
-    box-shadow:none
-}
-.danger {
-    background:linear-gradient(135deg,#a82424,#d04438);
-    color:white
-}
-.status {
-    font-size:13px;
-    color:var(--muted);
-    margin-top:12px;
-    min-height:18px;
-    overflow-wrap:anywhere
-}
-.progress {
-    height:9px;
-    background:#e8edf6;
-    border-radius:20px;
-    overflow:hidden;
-    margin:15px 0
-}
-.progress span {
-    height:100%;
-    display:block;
-    background:linear-gradient(90deg,var(--gold),#f1d18a);
-    width:0;
-    transition:width .2s;
-    border-radius:20px
-}
-.questiontop {
-    display:flex;
-    justify-content:space-between;
-    gap:9px;
-    align-items:center;
-    flex-wrap:wrap
-}
-.pill {
-    background:#eef2fa;
-    color:#263d68;
-    padding:8px 11px;
-    border:1px solid #dce4f1;
-    border-radius:30px;
-    font-size:11px;
-    font-weight:850;
-    letter-spacing:.3px
-}
-.qtitle {
-    font-size:clamp(18px,3vw,23px);
-    line-height:1.55;
-    margin:23px 0 18px;
-    font-weight:750;
-    letter-spacing:-.25px
-}
-.option {
-    display:flex;
-    gap:12px;
-    align-items:flex-start;
-    border:1px solid var(--line);
-    border-radius:12px;
-    padding:14px;
-    margin:9px 0;
-    cursor:pointer;
-    background:#fff;
-    transition:border-color .15s,background .15s
-}
-.option:hover {
-    border-color:#8ea6d0;
-    background:#f7f9fe
-}
-.option:has(input:checked) {
-    border-color:#456eb2;
-    background:#f0f5ff;
-    box-shadow:0 0 0 2px #456eb21a
-}
-.option input {
-    width:auto;
-    margin-top:5px;
-    accent-color:var(--blue)
-}
-.nav {
-    display:flex;
-    gap:9px;
-    justify-content:space-between;
-    flex-wrap:wrap;
-    margin-top:20px
-}
-.nav button {
-    flex:1;
-    min-width:145px
-}
-.small {
-    font-size:12px;
-    color:#68758b;
-    line-height:1.65
-}
-.gridnav {
-    display:flex;
-    gap:7px;
-    flex-wrap:wrap;
-    margin-top:14px
-}
-.gridnav button {
-    padding:8px 11px;
-    font-size:11px;
-    min-width:37px
-}
-.answered {
-    background:var(--green)!important;
-    color:white!important;
-    border-color:var(--green)!important
-}
-.footer {
-    text-align:center;
-    font-size:10px;
-    color:#738097;
-    padding:24px 16px 30px;
-    letter-spacing:.6px
-}
-.examcard hr {
-    border:0;
-    border-top:1px solid #e7ebf3;
-    margin:22px 0
-}
-.examcard .eyebrow {
-    margin-top:8px
-}
-@media(max-width:560px) {
-    header {
-        padding:25px 13px 22px
-    }
-    .wrap {
-        margin:16px auto;
-        padding:0 10px
-    }
-    .panel,.examcard {
-        border-radius:14px;
-        padding:18px 15px
-    }
-    .row>* {
-        min-width:100%
-    }
-    .questiontop {
-        align-items:stretch
-    }
-    .pill {
-        flex:1;
-        text-align:center
-    }
-    .nav {
-        gap:8px
-    }
-    .nav button {
-        min-width:100%;
-        padding:13px
-    }
-    .gridnav button {
-        flex:0 0 auto
-    }
-    .notice {
-        font-size:13px;
-        padding:12px
-    }
-    .qtitle {
-        margin:18px 0 14px
-    }
-}
-@media(prefers-reduced-motion:reduce) {
-    * {
-        scroll-behavior:auto!important;
-        transition:none!important
-    }
-}
-
-/* VERTICAL LAYOUT — KEEP CONTENT EASY TO READ ON PHONES */
-#questionNav {
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 8px;
-}
-#questionNav button {
-    width: 100%;
-    min-height: 42px;
-    text-align: left;
-    padding: 10px 14px;
-}
-#answerArea {
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 8px;
-}
-#answerArea .option {
-    width: 100%;
-    margin: 0;
-}
-#answerArea textarea {
-    display: block;
-    width: 100%;
-    min-height: 180px;
-}
-.row, .nav, .gridnav {
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-}
-.row > *, .nav button, .gridnav button {
-    width: 100%;
-    min-width: 0;
-}
-.gridnav button {
-    text-align: left;
-}
-
-.prelaunch-panel {
-  border:1px solid #d8e1f0;
-  background:linear-gradient(145deg,#ffffff,#f7f9ff,#fffaf0);
-  padding:clamp(22px,5vw,42px);
-  overflow:hidden;
-}
-
-.emblem{
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=0.5, viewport-fit=cover">
+<meta name="theme-color" content="#1d376a">
+<title>CISCE CLASS – IX RESULTS PORTAL : 2027</title>
+<style>
+:root{--navy:#101a35;--blue:#254a87;--gold:#e3b85f;--paper:#f3f6fc;--ink:#182238;--muted:#66738b;--line:#dce3ef;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;background:radial-gradient(circle at 8% 0%,#e4ecfb 0,transparent 34%),radial-gradient(circle at 100% 12%,#fff1d6 0,transparent 25%),var(--paper);color:var(--ink);font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;line-height:1.55;text-transform:uppercase}body *{text-transform:uppercase}
+header{position:relative;overflow:hidden;background:linear-gradient(120deg,#0c1530 0%,#1d376a 55%,#315aa0 100%);color:gold;padding:34px 16px 28px;text-align:center;border-bottom:10px solid var(--gold);box-shadow:0 12px 32px #101d3a22}header:before,header:after{content:"";position:absolute;border:50px solid #ffffff20;border-radius:100%;pointer-events:none}header:before{width:260px;height:260px;top:-180px;left:-60px}header:after{width:320px;height:320px;right:-140px;bottom:-240px}header h1{position:relative;font-size:clamp(19px,3.2vw,30px);line-height:1.25;margin:0 0 10px;letter-spacing:.8px;font-weight:950}header p{position:relative;margin:5px;font-size:clamp(12px,2vw,17px);letter-spacing:1.2px;font-weight:950;color:gold}
+.wrap{width:min(980px,100% - 24px);margin:26px auto}.panel{background:rgba(255,255,255,.97);border:1px solid #d9e1ef;border-radius:18px;padding:clamp(18px,4vw,30px);box-shadow:0 12px 35px #15284b0b;margin-bottom:18px}.panel h2{margin:8px 0 12px;font-size:clamp(21px,3vw,28px)}.hidden{display:none!important}.eyebrow{display:flex;align-items:center;gap:9px;color:#51617e;font-size:20px;font-weight:850;letter-spacing:1.5px}.eyebrow:before{content:"";display:inline-block;width:22px;height:10px;background:var(--gold);border-radius:5px}label{display:block;font-size:12px;font-weight:800;letter-spacing:.45px;margin:14px 0 7px;color:#34415a}input{width:100%;padding:13px 14px;border:1px solid #c8d2e2;border-radius:10px;font:inherit;color:var(--ink);background:#fbfcff;outline:none}input:focus{border-color:#4b72b8;box-shadow:0 0 0 4px #254a8729;background:white}.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}button{width:100%;border:1px solid transparent;border-radius:10px;padding:13px 17px;font:inherit;font-size:12px;letter-spacing:.4px;font-weight:850;cursor:pointer;background:linear-gradient(135deg,var(--blue),#315ca4);color:white;box-shadow:0 5px 13px #254a8724}button:disabled{opacity:.5;cursor:not-allowed}.secondary{background:#eef2f9;color:var(--navy);border-color:#dbe3f0;box-shadow:none}.small{font-size:15px;color:#68758b;line-height:1.65}.status{font-size:13px;color:var(--muted);margin-top:12px;min-height:20px;overflow-wrap:anywhere}.notice{background:linear-gradient(115deg,#fff8e8,#fffdf7);border:1px solid #f1dfb8;border-left:5px solid var(--gold);padding:15px 17px;border-radius:12px;line-height:1.7;font-size:14px}.gate{text-align:center;border:1px solid #d8e1f0;background:linear-gradient(145deg,#fff,#f7f9ff,#fffaf0);padding:clamp(22px,5vw,42px)}.emblem{
   width:110px;
   height:110px;
   object-fit:contain;
@@ -449,352 +18,117 @@ button:disabled {
   background:transparent;
   border:none;
   border-radius:0;
+}.timer{font-size:clamp(34px,8vw,58px);font-weight:950;letter-spacing:1px;color:#14264b;font-variant-numeric:tabular-nums;margin:14px 0}.gate-sub{font-size:20px;font-weight:900;letter-spacing:1.2px;color:#9a742c}.footer{text-align:center;font-size:10px;color:#738097;padding:18px 16px 28px;letter-spacing:.5px}
+.result-card{border:1px solid #d9e1ef;background:linear-gradient(145deg,#fff,#f7f9ff);border-radius:18px;padding:clamp(18px,4vw,32px);text-align:center}.result-score{font-size:clamp(50px,12vw,82px);font-weight:950;line-height:1.1;color:#14264b;margin:14px 0}.result-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:22px 0}.result-meta>div{padding:14px;border:1px solid #e1e7f1;border-radius:12px;background:#fff}.result-meta strong,.result-meta span{display:block}.result-meta strong{font-size:18px;color:#1d376a;overflow-wrap:anywhere}.result-meta span{font-size:10px;color:#738097;font-weight:900;margin-top:4px}.result-stamp{display:inline-block;border:1px solid #d8b45e;background:#fff8e8;color:#805f1f;border-radius:30px;padding:12px 18px;font-size:clamp(14px,3vw,20px);font-weight:950;letter-spacing:1px}.grade-scale{margin:18px 0;padding:18px;border:1px solid #d9e1ef;border-radius:14px;background:#fff;text-align:left}.grade-scale h3{margin:0 0 6px;color:#14264b;font-size:16px}.grade-scale p{margin:0 0 13px;color:#66738b;font-size:11px;font-weight:700}.grade-scale-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.grade-scale-item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;border:1px solid #e1e7f1;border-radius:9px;background:#f9fbff;font-size:12px;font-weight:850}.grade-scale-item strong{color:#1d376a;font-size:14px}
+@media(max-width:560px){header{padding:25px 13px 22px}.wrap{margin:16px auto}.panel{border-radius:14px;padding:18px 15px}.notice{font-size:13px;padding:12px}.result-meta,.grade-scale-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+/* RESTRICT TEXT SELECTION */
+html, body, body * {
+    -webkit-user-select: none !important;
+    -moz-user-select: none !important;
+    -ms-user-select: none !important;
+    user-select: none !important;
+
+    -webkit-touch-callout: none !important;
 }
 
-.prelaunch-heading {
-  color:#14264b;
-  margin:8px 0!important;
+/* PREVENT IMAGE DRAGGING */
+img {
+    -webkit-user-drag: none !important;
+    user-drag: none !important;
 }
 
-.prelaunch-subtitle {
-  font-size:11px;
-  font-weight:900;
-  letter-spacing:1.2px;
-  color:#9a742c;
+/* KEEP LOGIN FIELDS FUNCTIONAL */
+input {
+    -webkit-user-select: text !important;
+    user-select: text !important;
 }
-
-.prelaunch-rule {
-  height:2px;
-  width:80px;
-  margin:20px auto;
-  background:#d8b45e;
-}
-
-.prelaunch-message {
-  font-weight:950;
-  color:#254a87;
-  letter-spacing:.6px;
-}
-
-.prelaunch-timer-label {
-  font-size:11px;
-  font-weight:900;
-  letter-spacing:1.5px;
-  margin-top:25px;
-  color:#66738b;
-}
-
-.prelaunch-panel .timer {
-  font-size:clamp(38px,9vw,64px);
-  color:#14264b;
-  font-variant-numeric:tabular-nums;
-}
-
-.prelaunch-status {
-  font-size:12px;
-  font-weight:850;
-  color:#9a742c;
-}
-
-.prelaunch-grid {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:9px;
-  margin-top:25px;
-}
-
-.prelaunch-grid>div {
-  padding:13px 7px;
-  border:1px solid #e1e7f1;
-  border-radius:12px;
-  background:#fff;
-}
-
-.prelaunch-grid strong,
-.prelaunch-grid span {
-  display:block;
-}
-
-.prelaunch-grid strong {
-  color:#1d376a;
-  font-size:14px;
-}
-
-.prelaunch-grid span {
-  color:#738097;
-  font-size:9px;
-  font-weight:900;
-  margin-top:5px;
-}
-
-@media(max-width:480px) {
-  .prelaunch-grid {
-    grid-template-columns:1fr;
-  }
-}
-/* READ-ONLY QUESTION PAPER DURING THE READING WINDOW */
-.reading-paper{margin-top:22px;padding:18px;border:1px solid #dbe2ee;border-radius:16px;background:#fff;color:#17233b;text-align:left;max-height:58vh;overflow:auto}
-.reading-paper .paper-question{padding:14px 0;border-bottom:1px solid #e7ebf2;line-height:1.55}
-.reading-paper .paper-question:last-child{border-bottom:0}
-.reading-paper .paper-question strong{display:block;margin-bottom:8px;color:#17233b}
-.reading-paper .paper-option{display:block;padding:3px 0 3px 12px;color:#39465c}
-.reading-paper .paper-part{margin:18px 0 8px;padding:9px 12px;border-radius:8px;background:#edf2fa;color:#1d376a;font-weight:900}
-#submitBtn:disabled{opacity:.48;cursor:not-allowed;filter:grayscale(.35)}
-/* GLOBAL TYPOGRAPHY — ALL TEXT IN UPPERCASE */
-body, body * {
-    text-transform: uppercase !important;
-}
-  
-#submissionActions,#retakeNotice{display:none!important}
-body.portal-closed{background:#101a35!important;min-height:100vh;display:grid;place-items:center;padding:20px}
-body.portal-closed #closedPanel{display:block!important;max-width:760px;width:100%;margin:auto;text-align:center;padding:clamp(28px,6vw,56px);border-top:8px solid #e3b85f}
-body.portal-closed #closedPanel h2{color:#101a35;font-size:clamp(25px,5vw,38px)}
-body.portal-closed #closedPanel p{line-height:1.8}
 </style>
- </head>
- <body>
-  <header>
-   <h1>
-    CISCE CLASS – IX NEXUS EXAMINATION : 2027
-   </h1>
-   <p>
-    NEXUS [TEST – II] EXAMINATION  | ADVANCED COMPETENCY ASSESSMENT
-   </p>
-   <k>
-    MAXIMUM MARKS : 100   |   WRITING TIME : 3 HOURS
-   </k>
-  </header>
-  <main class="wrap">
-   <section class="panel" id="authPanel">
-    <div class="eyebrow">CANDIDATE'S AUTHENTICATION</div>
-    <h2>🔒 CANDIDATE'S LOGIN CREDENTIALS 🔒</h2>
-    <p class="small">PLEASE ENTER YOUR 12–DIGIT HALL TICKET NUMBER AS YOUR USERNAME AND YOUR DATE OF BIRTH IN (DD/MM/YYYY) FORMAT AS YOUR PASSWORD.</p>
-    <label for="hallTicket">USERNAME — CISCE CLASS – IX HALL TICKET NUMBER</label>
-    <input autocomplete="username" id="hallTicket" inputmode="numeric" maxlength="12" placeholder="Enter your 12-digit Hall Ticket Number" required="" type="text" />
-    <label for="dobPassword">PASSWORD — DATE OF BIRTH (DDMMYYYY)</label>
-    <input autocomplete="current-password" id="dobPassword" maxlength="10" placeholder="Enter your DOB – (DDMMYYYY)" required="" type="password" />
-    <label for="candidateEmail">EMAIL ID — MANDATORY, FOR RECEIVING YOUR RESPONSE COPY</label>
-    <input autocomplete="email" id="candidateEmail" inputmode="email" maxlength="120" placeholder="Enter your EMAIL ID" required type="email" />
-    <div class="row" style="margin-top:16px"><button id="loginBtn">LOGIN TO NEXUS [TEST – II] EXAMINATION</button></div>
-    <div class="status" id="authStatus"></div>
-    <p class="small"></p>
-   </section>
-   
-<!-- PRE-EXAMINATION COUNTDOWN PANEL -->
-<section class="panel hidden prelaunch-panel" id="preExamPanel" style="text-align:center">
-
-  <div class="eyebrow" style="justify-content:center">
-    OFFICIAL EXAMINATION COMMENCEMENT NOTICE
-  </div>
-
-  <img class="emblem" src="logo.png" alt="CISCE LOGO">
-
-  <h2 class="prelaunch-heading">WELCOME TO NEXUS [TEST – II] EXAMINATION </h2>
-
-  <p class="prelaunch-subtitle">
-    CISCE CLASS – IX NEXUS EXAMINATION : 2027
-  </p>
-
-  <div class="prelaunch-rule"></div>
-
-  <p class="prelaunch-message">
-    THE EXAMINATION PORTAL IS CURRENTLY IN PRE-LOGIN MODE.
-  </p>
-
-  <p class="small">
-    CANDIDATE LOGIN SERVICES WILL BE ENABLED AUTOMATICALLY
-    AT THE SCHEDULED TIME. PLEASE KEEP YOUR EXAMINATION
-    CREDENTIALS READY.
-  </p>
-
-  <div class="prelaunch-timer-label">CANDIDATE LOGIN OPENS IN</div>
-
-  <div class="timer" id="gateTimer">00:00:00</div>
-
-  <div class="prelaunch-status" id="gateStatus">
-    CANDIDATE LOGIN OPENS AT 9:40 A.M. (IST) ON 26TH DECEMBER, 2026.
-  </div>
-
-  <div class="prelaunch-grid">
-    <div>
-      <strong>09:40 A.M.</strong>
-      <span>CANDIDATE LOGIN</span>
-    </div>
-    <div>
-      <strong>09:45 A.M.</strong>
-      <span>READING PERIOD</span>
-    </div>
-    <div>
-      <strong>10:00 A.M.</strong>
-      <span>WRITING SESSION</span>
-    </div>
-  </div>
-
-  <div class="notice" style="text-align:left;margin-top:20px">
-    <b>IMPORTANT CANDIDATE ADVISORY</b><br>
-    • THE LOGIN DASHBOARD WILL REMAIN HIDDEN UNTIL 9:40 A.M.<br>
-    • THE QUESTION PAPER WILL BE DISPLAYED IN READ-ONLY MODE FROM 9:45 A.M.<br>
-    • THE READING PERIOD WILL END AT 10:00 A.M.<br>
-    • THE WRITING SESSION WILL BEGIN AUTOMATICALLY.<br>
-    • KEEP THIS PAGE OPEN FOR AUTOMATIC EXAMINATION TRANSITIONS.
-  </div>
-
-  <p class="small" style="margin-top:20px">
-    WISHING ALL CANDIDATES THE VERY BEST.
-    STAY CALM, THINK CLEARLY AND GIVE YOUR BEST PERFORMANCE.
-  </p>
-
+</head>
+<body>
+<header>
+<div style="display:flex; justify-content:center; align-items:center;">
+    <img src="logo.png"
+         style="width:150px; height:150px; object-fit:contain; border-radius:50%; background:white; box-shadow:0 0 20px rgba(16,185,129,0.5);">
+</div>
+<div style="height:25px;"> </div>
+<h1>CISCE CLASS – IX NEXUS RESULTS PORTAL : 2027</h1><p>OFFICIAL CANDIDATE RESULT ACCESS</p></header>
+<main class="wrap">
+<section class="panel gate" id="openingPanel">
+ <div class="eyebrow" style="justify-content:center">OFFICIAL CISCE NEXUS WEBSITE RESULTS PORTAL NOTICE</div><img class="emblem" src="logo.png" alt="CISCE LOGO">
+ <h2>WELCOME TO THE CISCE CLASS – IX NEXUS RESULTS PORTAL</h2>
+ <p class="gate-sub">CISCE CLASS – IX NEXUS [TEST – II] EXAMINATION : 2027</p>
+ <p class="small">CANDIDATE RESULT ACCESS WILL BE ENABLED AUTOMATICALLY AT THE SCHEDULED OPENING TIME.</p>
+ <div class="gate-sub" id="gateCaption">RESULTS PORTAL OPENS IN</div><div class="timer" id="gateTimer">--:--:--</div>
+ <p class="small" id="openingDateText"></p>
+ <p class="small">WISHING ALL CANDIDATES THE VERY BEST for their FUTURE ENDEAVOURS.</p>
 </section>
-
-<!-- POST-LOGIN WAITING PANEL -->
-<section class="panel hidden" id="waitPanel" style="text-align:center">
-
-  <div class="eyebrow" style="justify-content:center">
-    CANDIDATE AUTHENTICATION SUCCESSFUL
-  </div>
-
-  <h2 id="waitTitle">QUESTION PAPER ACCESS OPENS IN</h2>
-
-  <p class="small" id="waitMessage">
-    PLEASE WAIT FOR THE SCHEDULED READING PERIOD.
-  </p>
-
-  <div class="timer" id="waitTimer">00:00:00</div>
-
-  <div class="notice">
-    THE QUESTION PAPER WILL BE DISPLAYED IN READ-ONLY MODE FROM 9:45 A.M.
-    THE ANSWERING INTERFACE WILL REMAIN LOCKED UNTIL 10:00 A.M.
-    PLEASE KEEP THIS PAGE OPEN.
-  </div>
-
+<section class="panel hidden" id="authPanel">
+ <div class="eyebrow">CANDIDATE'S AUTHENTICATION</div>
+ <h2>🔒 CANDIDATE'S LOGIN CREDENTIALS 🔒</h2>
+ <p class="small">PLEASE ENTER YOUR 12-DIGIT HALL TICKET NUMBER AS YOUR USERNAME AND YOUR DATE OF BIRTH IN (DD/MM/YYYY) FORMAT AS YOUR PASSWORD. EMAIL ID IS NOT REQUIRED.</p>
+ <label for="hallTicket">USERNAME — CISCE CLASS – IX HALL TICKET NUMBER</label>
+ <input autocomplete="username" id="hallTicket" inputmode="numeric" maxlength="12" placeholder="ENTER YOUR 12-DIGIT HALL TICKET NUMBER" required type="text">
+ <label for="dobPassword">PASSWORD — DATE OF BIRTH (DDMMYYYY)</label>
+ <input autocomplete="current-password" id="dobPassword" maxlength="10" placeholder="ENTER YOUR DOB – (DDMMYYYY)" required type="password">
+ <div class="row"><button id="loginBtn" type="button">VIEW MY RESULT</button></div><div class="status" id="authStatus" role="status" aria-live="polite"></div>
 </section>
+<section class="panel hidden" id="resultPanel">
+    <div class="eyebrow">CANDIDATE RESULT RECORD DASHBOARD</div>
+    <div class="result-card">
+     <div class="result-stamp">CISCE CLASS – IX BOARD final RESULT</div>
+     <h2 style="margin-top:18px">CISCE CLASS – IX NEXUS [TEST – II] EXAMINATION : 2027</h2>
+     <p class="small" id="resultCandidate"></p>
+     <div class="result-score"><span id="resultMarks">--</span><span style="font-size:25px"> / 100</span></div>
+     <div class="result-meta">
+      <div><strong id="resultPercentage">--%</strong><span>TOTAL PERCENTAGE</span></div>
+      <div><strong id="resultGrade">--</strong><span>final GRADE AWARDED</span></div>
+      <div><strong>100</strong><span>MAXIMUM MARKS FOR THE EXAMINATION</span></div>
+      <div><strong>CENTRALLY EVALUATED</strong><span> FINAL RESULT STATUS</span></div>
+      <div><strong>DIGITALLY AUTHENTICATED</strong><span> CHIEF COORDINATOR'S SIGNATURE</span></div>
+      <div><strong id="resultReference">NEXUS-2027</strong><span>PERMANENT final RECORD ID</span></div>
+     </div>
+     <div class="notice" style="text-align:left">
+      <b>RESULT RECORD NOTICE :</b><br>
+      <div style="height:15px;"> </div>
+      YOUR RESULT HAS BEEN FINALLY DECLARED AND FORMALLY RECORDED. THE MARKS ASSIGNED TO YOUR HALL TICKET NUMBER ARE PERMANENT AND CONCLUSIVE – NO FURTHER ALTERATIONS, REVISIONS OR MODIFICATIONS SHALL BE PERMITTED. WE EXTEND OUR BEST WISHES FOR YOUR FUTURE ACADEMIC ENDEAVOURS.
+     </div>
+    </div>
+    <div class="grade-scale" aria-label="GRADE CLASSIFICATION">
+     <h3>GRADE CLASSIFICATION</h3>
+     <p>FOR CANDIDATE REFERENCE – THE GRADE IS DETERMINED BY THE MARKS OBTAINED.</p>
+     <div class="grade-scale-grid">
+      <div class="grade-scale-item"><span>90–100 MARKS</span><strong>A</strong></div>
+      <div class="grade-scale-item"><span>80–89 MARKS</span><strong>B</strong></div>
+      <div class="grade-scale-item"><span>70–79 MARKS</span><strong>C</strong></div>
+      <div class="grade-scale-item"><span>60–69 MARKS</span><strong>D</strong></div>
+      <div class="grade-scale-item"><span>50–59 MARKS</span><strong>E</strong></div>
+      <div class="grade-scale-item"><span>40–49 MARKS</span><strong>P</strong></div>
+      <div class="grade-scale-item"><span>30–39 MARKS</span><strong>F</strong></div>
+      <div class="grade-scale-item"><span>0–29 MARKS</span><strong>F</strong></div>
+     </div>
+    </div>
+    <p class="small" style="text-align:center;margin-top:16px">🥇CHAIRMAN AND CHIEF COORDINATOR, CISCE CLASS – IX BOARD 🥇</p>
+    <div style="height:25px;"> </div>
+    <button class="secondary" id="resultSignoutBtn" type="button">SIGN OUT</button>
+   </section>
+<section class="panel gate hidden" id="closedPanel">
+ <div class="eyebrow" style="justify-content:center">OFFICIAL PORTAL CLOSURE NOTICE</div><img class="emblem" src="logo.png" alt="CISCE LOGO">
+ <h2>RESULTS PORTAL ACCESS HAS CLOSED</h2>
+ <p class="small">THE OFFICIAL RESULTS PORTAL WINDOW HAS ENDED. NO FURTHER CANDIDATE ACCESS IS AVAILABLE.</p>
+ <p class="small" id="closingDateText"></p>
+</section>
+</main>
+<div class="footer">CISCE CLASS – IX NEXUS EXAMINATION : 2027 · KEEP YOUR LOGIN CREDENTIALS CONFIDENTIAL, DON'T SHARE YOUR CREDENTIALS TO ANY THIRD – PARTY AUTHORITIES.</div>
+<script>
+// ============================================================
+// OFFICIAL PORTAL SCHEDULE — INDIA STANDARD TIME (IST, UTC+05:30)
+// EDIT ONLY THESE TWO VALUES TO SET THE REQUIRED ACCESS WINDOW.
+// FORMAT: YYYY-MM-DDTHH:MM:SS+05:30
+// ============================================================
+const PORTAL_OPENS_AT = '2026-12-26T17:00:00+05:30';
+const PORTAL_CLOSES_AT = '2027-01-08T23:59:59+05:30';
 
-   <section class="panel hidden" id="welcomePanel">
-    <div class="eyebrow">
-     CANDIDATE DETAILS AS PER THE CISCE RECORDS :
-    </div>
-    <h2 id="welcomeTitle">
-     Welcome
-    </h2>
-    <p id="accountEmail">
-    </p>
-    <div class="notice">
-     <b>
-      EXAMINATION INSTRUCTIONS
-     </b>
-     <br/>
-     • LOGIN OPENS AT 9:40 A.M. (IST). THE QUESTION PAPER IS DISPLAYED IN READ-ONLY MODE FROM 9:45 A.M. (IST).
-     <br/>
-     • READING TIME: 9:45 A.M. TO 10:00 A.M. THE QUESTION PAPER IS DISPLAYED IN READ-ONLY MODE. THE ANSWERING INTERFACE AND 3-HOUR WRITING TIMER BEGIN AUTOMATICALLY AT 10:00 A.M.
-     <br/>
-     • THE PAPER CONTAINS 100 OBJECTIVE QUESTIONS. EACH QUESTION CARRIES 1 MARKS. TOTAL: 100 MARKS. NO SUBJECTIVE TYPING IS PERMITTED.
-     <br/>
-     • SELECT ONE OPTION FOR EACH QUESTION. RESPONSES ARE SAVED IN THE DATABASE. MANUAL SUBMISSION OPENS AT 11:00 A.M. IST. AUTOMATIC CLOSURE OCCURS AT 1:00 P.M. IST.
-     <br/>
-     • ALL QUESTIONS ARE OBJECTIVE TYPE. EACH QUESTION CARRIES 2 MARKS. THERE IS NO NEGATIVE MARKING.
-     <br/>
-     • EXAMINATION DATE: DECEMBER 26, 2026. LOGIN: 9:40 A.M. | READING: 9:45–10:00 A.M. | WRITING: 10:00 A.M.–1:00 P.M. (IST).
-     <br/>
-    </div>
-    <div class="status" id="savedInfo">
-    </div>
-    <button id="startBtn" style="margin-top:14px">
-     WAIT FOR THE AUTOMATIC EXAMINATION SCHEDULE
-    </button>
-    <button class="secondary" id="signoutBtn" style="margin-top:14px">
-     SIGN OUT OF THE PORTAL SERVICES
-    </button>
-   </section>
-   <section class="panel hidden" id="readingPanel">
-    <div class="eyebrow">OFFICIAL READING PERIOD — QUESTION PAPER DISPLAY</div>
-    <h2 style="text-align:center">QUESTION PAPER — READ ONLY</h2>
-    <p class="small" style="text-align:center">THE COMPLETE QUESTION PAPER IS AVAILABLE FOR READING. ANSWER SELECTION, RESPONSE SAVING AND SUBMISSION ARE LOCKED UNTIL 10:00 A.M. (IST).</p>
-    <div class="timer" id="readingTimer" style="text-align:center">15:00</div>
-    <div class="progress"><span id="readingProgress"></span></div>
-    <div class="notice" style="text-align:center">READING PERIOD ENDS AT 10:00 A.M. (IST). THE ANSWERING INTERFACE WILL OPEN AUTOMATICALLY.</div>
-    <p class="status" id="readingStatus" style="text-align:center">READING PERIOD IN PROGRESS.</p>
-    <div id="readingPaperPreview" class="reading-paper" aria-label="Question paper for reading"></div>
-   </section>
-   <section class="examcard hidden" id="examPanel">
-    <div class="questiontop">
-     <span class="pill" id="partPill">
-      PART I
-     </span>
-     <span class="pill" id="qCount">
-      QUESTION 1 OF 100
-     </span>
-     <span class="pill">
-      TIME LEFT
-      <span id="writingTimer">
-       03:00:00
-      </span>
-     </span>
-    </div>
-    <div class="progress">
-     <span id="examProgress">
-     </span>
-    </div>
-    <div class="eyebrow" id="partName">
-    </div>
-    <div class="qtitle" id="questionText">
-    </div>
-    <div id="answerArea">
-    </div>
-    <div class="small" id="saveState">
-     YOUR RESPONSE WILL BE SAVED.
-    </div>
-    <div class="nav">
-     <button class="secondary" id="prevBtn">
-      ← PREVIOUS
-     </button>
-     <button id="nextBtn">
-      NEXT QUESTION →
-     </button>
-    </div>
-    <hr style="border:0;border-top:1px solid #e5e9f1;margin:20px 0"/>
-    <div class="eyebrow">
-     QUESTION NAVIGATION
-    </div>
-    <div class="gridnav" id="questionNav">
-    </div>
-    <div class="nav">
-     <button class="danger" id="submitBtn">
-      FINAL SUBMISSION
-     </button>
-    </div>
-    <p class="small">
-     Final submission locks the response. The timer submits automatically when the writing period ends.
-    </p>
-   </section>
-   <section class="panel hidden" id="donePanel">
-    <div class="eyebrow">
-     SUBMISSION STATUS
-    </div>
-    <h2 id="doneTitle">
-     Response Submitted
-    </h2>
-    <p id="doneMessage">
-     Your response has been recorded.
-    </p>
-    <p class="small" id="receipt">
-    </p>
-    <div class="row" id="submissionActions" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:18px">
-     <button id="emailCopyBtn" class="secondary" type="button">EMAIL MY RESPONSE COPY</button>
-     <button id="retakeBtn" type="button">RETAKE THE SAME EXAMINATION</button>
-    </div>
-    <p class="small" id="retakeNotice">RETAKES ARE PERMITTED ONLY BEFORE 1:00 P.M. (IST). ALL ATTEMPTS SHARE THE OFFICIAL 1:00 P.M. CLOSING TIME.</p>
-   </section>
-  </main>
-  <div class="footer">
-   CISCE CLASS – IX NEXUS EXAMINATION : 2027 · TEST – II · KEEP YOUR LOGIN CREDENTIALS CONFIDENTIAL, DON'T SHARE YOUR CREDENTIALS TO ANY THIRD – PARTY AUTHORITIES.
-  </div>
-  <script>
-
-'use strict';
-const $ = id => document.getElementById(id);
-const show = id => $(id)?.classList.remove('hidden');
-const hide = id => $(id)?.classList.add('hidden');
-const status = (id, msg) => { if ($(id)) $(id).textContent = msg; };
 const CANDIDATES = [
     {
         "ht": "270034633744",
@@ -1547,1393 +881,311 @@ const CANDIDATES = [
         "name": "KRISHNA REDDY"
     }
 ];
+const final_RESULTS = {
+  "270034633744": 98,
+  "270141830620": 65,
+  "270152986151": 75,
+  "270160760245": 78,
+  "270254060166": 80,
+  "270371837702": 88,
+  "270376242326": 65,
+  "270406585782": 75,
+  "270466791833": 78,
+  "270502540839": 80,
+  "270503064215": 83,
+  "270549809643": 88,
+  "270674525654": 94,
+  "270771318613": 65,
+  "270943721208": 71,
+  "271018973320": 73,
+  "271126522723": 75,
+  "271152348733": 78,
+  "271152447271": 79,
+  "271184502210": 80,
+  "271251745076": 83,
+  "271262179838": 84,
+  "271480708740": 88,
+  "271558094672": 91,
+  "271577384560": 94,
+  "271633204335": 95,
+  "271710918634": 65,
+  "271772514802": 71,
+  "271799945463": 73,
+  "271821616267": 74,
+  "271836334222": 75,
+  "271862752664": 76,
+  "271885694422": 78,
+  "271904453957": 79,
+  "271913445811": 80,
+  "271959762410": 83,
+  "272032305394": 84,
+  "272297128739": 88,
+  "272337004734": 91,
+  "272382630635": 94,
+  "272711127886": 95,
+  "272762335687": 65,
+  "272897211578": 66,
+  "272988782785": 70,
+  "273116995064": 71,
+  "273133294894": 72,
+  "273206063067": 73,
+  "273236163536": 74,
+  "273277369926": 75,
+  "273327033821": 76,
+  "273372348026": 78,
+  "273575190544": 79,
+  "273608051427": 80,
+  "273733395087": 82,
+  "273794220772": 83,
+  "273798291677": 84,
+  "273807575953": 85,
+  "273826451651": 87,
+  "273835956576": 88,
+  "274018054585": 90,
+  "274067733224": 91,
+  "274076808421": 94,
+  "274137102309": 95,
+  "274225372854": 65,
+  "274418155872": 66,
+  "274442716802": 67,
+  "274477274036": 68,
+  "274484988359": 69,
+  "274617322508": 70,
+  "274626628611": 71,
+  "274759267429": 72,
+  "274769884538": 73,
+  "274793633207": 74,
+  "274806292065": 75,
+  "274924845643": 76,
+  "274976709106": 78,
+  "275008278012": 79,
+  "275070611664": 80,
+  "275175581324": 82,
+  "275178750431": 83,
+  "275236654257": 84,
+  "275241586446": 85,
+  "275340691876": 87,
+  "275504399733": 88,
+  "275523463897": 89,
+  "275532977404": 90,
+  "275557735489": 91,
+  "275657852017": 93,
+  "275770640509": 94,
+  "275781810246": 95,
+  "275783105738": 65,
+  "275851123750": 66,
+  "276009697941": 67,
+  "276011669780": 68,
+  "276245179743": 69,
+  "276259740307": 70,
+  "276422510098": 71,
+  "276446132677": 72,
+  "276576661799": 73,
+  "276658260565": 74,
+  "276674085633": 75,
+  "276704408681": 76,
+  "276738321413": 78,
+  "276789861974": 79,
+  "276872816390": 80,
+  "276938159406": 81,
+  "276997851781": 82,
+  "277048779372": 83,
+  "277114617098": 84,
+  "277215561502": 85,
+  "277244693233": 86,
+  "277336730000": 87,
+  "277348196365": 88,
+  "277515842288": 89,
+  "277586431438": 90,
+  "277591383746": 91,
+  "277605110146": 92,
+  "277615152363": 93,
+  "277632793683": 94,
+  "277711783198": 95,
+  "277735934860": 65,
+  "277791720290": 66,
+  "277952537666": 67,
+  "277987636861": 68,
+  "278201693648": 69,
+  "278211885657": 70,
+  "278307842859": 71,
+  "278358290343": 72,
+  "278368266180": 73,
+  "278534098582": 74,
+  "278623150397": 75,
+  "278651230396": 76,
+  "278659281331": 78,
+  "278690971575": 79,
+  "278714312252": 80,
+  "278758532334": 81,
+  "278758976089": 82,
+  "279158449843": 83,
+  "279204461807": 84,
+  "279269736509": 85,
+  "279281965072": 86,
+  "279297648889": 87,
+  "279421838671": 88,
+  "279482887296": 89,
+  "279593918835": 90,
+  "279654325875": 91,
+  "279668272946": 92,
+  "279758906371": 93,
+  "279972214291": 94,
+  "279072212295": 95,
+};
+// FINAL MARKS ADJUSTMENT
+for (const hallTicket in final_RESULTS) {
+    if (hallTicket === "270034633744") {
+        final_RESULTS[hallTicket] = 92;
+    } else {
+        final_RESULTS[hallTicket] = Math.max(
+            0,
+            final_RESULTS[hallTicket] - 4
+        );
+    }
+}
+const $ = id => document.getElementById(id);
+// RESTRICT COMMON COPY / PASTE / CONTEXT-MENU ACTIONS
 
-const questions = [
-  // SECTION A — INDIAN HISTORY, HERITAGE & WORLD CIVILISATION
-  {
-    "id": 1, "section": 1, "sectionTitle": "SECTION A — HISTORY, HERITAGE & CIVILISATION", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which feature of the Harappan civilisation provides the strongest evidence of advanced urban planning?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Standardised weights and measures", "value": "A"},
-      {"label": "B. Monumental royal tombs", "value": "B"},
-      {"label": "C. Planned street grids and covered drainage systems", "value": "C"},
-      {"label": "D. Extensive iron weapon production", "value": "D"}
-    ],
-    "answerKey": "C"
-  },
-  {
-    "id": 2, "section": 1, "sectionTitle": "SECTION A — HISTORY, HERITAGE & CIVILISATION", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which Ashokan inscription is particularly significant for its use of Greek and Aramaic languages?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Kandahar inscription", "value": "A"},
-      {"label": "B. Sarnath pillar inscription", "value": "B"},
-      {"label": "C. Allahabad pillar inscription", "value": "C"},
-      {"label": "D. Junagadh inscription", "value": "D"}
-    ],
-    "answerKey": "A"
-  },
-  {
-    "id": 3, "section": 1, "sectionTitle": "SECTION A — HISTORY, HERITAGE & CIVILISATION", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "The ancient Indian university of Nalanda was located in which present-day state?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Uttar Pradesh", "value": "A"},
-      {"label": "B. Madhya Pradesh", "value": "B"},
-      {"label": "C. Odisha", "value": "C"},
-      {"label": "D. Bihar", "value": "D"}
-    ],
-    "answerKey": "D"
-  },
-  {
-    "id": 4, "section": 1, "sectionTitle": "SECTION A — HISTORY, HERITAGE & CIVILISATION", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Who authored the ancient Sanskrit political treatise Arthashastra?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Kalidasa", "value": "A"},
-      {"label": "B. Kautilya (Chanakya)", "value": "B"},
-      {"label": "C. Banabhatta", "value": "C"},
-      {"label": "D. Patanjali", "value": "D"}
-    ],
-    "answerKey": "B"
-  },
-  {
-    "id": 5, "section": 1, "sectionTitle": "SECTION A — HISTORY, HERITAGE & CIVILISATION", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which Mughal emperor commissioned the construction of Fatehpur Sikri as his imperial capital?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Shah Jahan", "value": "A"},
-      {"label": "B. Aurangzeb", "value": "B"},
-      {"label": "C. Akbar", "value": "C"},
-      {"label": "D. Humayun", "value": "D"}
-    ],
-    "answerKey": "C"
-  },
-  {
-    "id": 6, "section": 1, "sectionTitle": "SECTION A — HISTORY, HERITAGE & CIVILISATION", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "The Permanent Settlement of Bengal was introduced in 1793 under which Governor-General?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Lord Cornwallis", "value": "A"},
-      {"label": "B. Lord Wellesley", "value": "B"},
-      {"label": "C. Lord Dalhousie", "value": "C"},
-      {"label": "D. Warren Hastings", "value": "D"}
-    ],
-    "answerKey": "A"
-  },
-  {
-    "id": 7, "section": 1, "sectionTitle": "SECTION A — HISTORY, HERITAGE & CIVILISATION", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which organisation was founded in 1885 and became a major platform of the Indian national movement?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Muslim League", "value": "A"},
-      {"label": "B. Home Rule League", "value": "B"},
-      {"label": "C. Swaraj Party", "value": "C"},
-      {"label": "D. Indian National Congress", "value": "D"}
-    ],
-    "answerKey": "D"
-  },
-  {
-    "id": 8, "section": 1, "sectionTitle": "SECTION A — HISTORY, HERITAGE & CIVILISATION", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Who was the first Indian woman to become President of the Indian National Congress?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Sarojini Naidu", "value": "A"},
-      {"label": "B. Annie Besant", "value": "B"},
-      {"label": "C. Sucheta Kripalani", "value": "C"},
-      {"label": "D. Vijaya Lakshmi Pandit", "value": "D"}
-    ],
-    "answerKey": "B"
-  },
-  {
-    "id": 9, "section": 1, "sectionTitle": "SECTION A — HISTORY, HERITAGE & CIVILISATION", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "The Champaran Satyagraha of 1917 was primarily associated with the grievances of which group?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Textile mill workers", "value": "A"},
-      {"label": "B. Indigo cultivators", "value": "B"},
-      {"label": "C. Railway employees", "value": "C"},
-      {"label": "D. Plantation miners", "value": "D"}
-    ],
-    "answerKey": "B"
-  },
-  {
-    "id": 10, "section": 1, "sectionTitle": "SECTION A — HISTORY, HERITAGE & CIVILISATION", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which event directly led to the withdrawal of the Non-Cooperation Movement in 1922?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Jallianwala Bagh massacre", "value": "A"},
-      {"label": "B. Simon Commission arrival", "value": "B"},
-      {"label": "C. Chauri Chaura incident", "value": "C"},
-      {"label": "D. Dandi March", "value": "D"}
-    ],
-    "answerKey": "C"
-  },
-  {
-    "id": 11, "section": 1, "sectionTitle": "SECTION A — HISTORY, HERITAGE & CIVILISATION", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which treaty formally ended the First World War between Germany and the Allied Powers?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Treaty of Versailles", "value": "A"},
-      {"label": "B. Treaty of Tordesillas", "value": "B"},
-      {"label": "C. Treaty of Utrecht", "value": "C"},
-      {"label": "D. Treaty of Paris (1763)", "value": "D"}
-    ],
-    "answerKey": "A"
-  },
-  {
-    "id": 12, "section": 1, "sectionTitle": "SECTION A — HISTORY, HERITAGE & CIVILISATION", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "The Renaissance began as a major cultural movement in which European country?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Germany", "value": "A"},
-      {"label": "B. Italy", "value": "B"},
-      {"label": "C. Spain", "value": "C"},
-      {"label": "D. Russia", "value": "D"}
-    ],
-    "answerKey": "B"
-  },
-  {
-    "id": 13, "section": 1, "sectionTitle": "SECTION A — HISTORY, HERITAGE & CIVILISATION", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which ancient civilisation developed a writing system commonly known as cuneiform?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Inca", "value": "A"},
-      {"label": "B. Ancient Egyptian", "value": "B"},
-      {"label": "C. Roman", "value": "C"},
-      {"label": "D. Sumerian", "value": "D"}
-    ],
-    "answerKey": "D"
-  },
-  {
-    "id": 14, "section": 1, "sectionTitle": "SECTION A — HISTORY, HERITAGE & CIVILISATION", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "The Magna Carta, signed in 1215, is historically important because it:",
-    "marks": 1,
-    "options": [
-      {"label": "A. Established the European Union", "value": "A"},
-      {"label": "B. Abolished all monarchies", "value": "B"},
-      {"label": "C. Limited certain powers of the English king", "value": "C"},
-      {"label": "D. Created the United Nations", "value": "D"}
-    ],
-    "answerKey": "C"
-  },
-  {
-    "id": 15, "section": 1, "sectionTitle": "SECTION A — HISTORY, HERITAGE & CIVILISATION", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which Indian ruler is associated with the construction of the Grand Trunk Road in its major historical form?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Sher Shah Suri", "value": "A"},
-      {"label": "B. Akbar", "value": "B"},
-      {"label": "C. Chandragupta Maurya", "value": "C"},
-      {"label": "D. Harshavardhana", "value": "D"}
-    ],
-    "answerKey": "A"
-  },
-  {
-    "id": 16, "section": 1, "sectionTitle": "SECTION A — HISTORY, HERITAGE & CIVILISATION", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which movement in India was launched in August 1942 with the slogan 'Do or Die'?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Swadeshi Movement", "value": "A"},
-      {"label": "B. Quit India Movement", "value": "B"},
-      {"label": "C. Khilafat Movement", "value": "C"},
-      {"label": "D. Civil Disobedience Movement", "value": "D"}
-    ],
-    "answerKey": "B"
-  },
-  {
-    "id": 17, "section": 1, "sectionTitle": "SECTION A — HISTORY, HERITAGE & CIVILISATION", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which architect designed the principal buildings of New Delhi's Central Vista during the British period?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Le Corbusier", "value": "A"},
-      {"label": "B. Charles Correa", "value": "B"},
-      {"label": "C. Edwin Lutyens", "value": "C"},
-      {"label": "D. Laurie Baker", "value": "D"}
-    ],
-    "answerKey": "C"
-  },
-  {
-    "id": 18, "section": 1, "sectionTitle": "SECTION A — HISTORY, HERITAGE & CIVILISATION", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which Indian classical dance form originated in the state of Kerala?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Kathak", "value": "A"},
-      {"label": "B. Odissi", "value": "B"},
-      {"label": "C. Manipuri", "value": "C"},
-      {"label": "D. Kathakali", "value": "D"}
-    ],
-    "answerKey": "D"
-  },
-  {
-    "id": 19, "section": 1, "sectionTitle": "SECTION A — HISTORY, HERITAGE & CIVILISATION", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Who was the first Indian to win a Nobel Prize?",
-    "marks": 1,
-    "options": [
-      {"label": "A. C. V. Raman", "value": "A"},
-      {"label": "B. Rabindranath Tagore", "value": "B"},
-      {"label": "C. Mother Teresa", "value": "C"},
-      {"label": "D. Amartya Sen", "value": "D"}
-    ],
-    "answerKey": "B"
-  },
-  {
-    "id": 20, "section": 1, "sectionTitle": "SECTION A — HISTORY, HERITAGE & CIVILISATION", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "The ancient Olympic Games were originally held at which Greek site?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Athens", "value": "A"},
-      {"label": "B. Sparta", "value": "B"},
-      {"label": "C. Delphi", "value": "C"},
-      {"label": "D. Olympia", "value": "D"}
-    ],
-    "answerKey": "D"
-  },
+document.addEventListener('contextmenu', function(e) {
+    e.preventDefault();
+});
 
-  // SECTION B — INDIAN POLITY, CIVICS & GEOGRAPHY
-  {
-    "id": 21, "section": 2, "sectionTitle": "SECTION B — CIVICS, GOVERNANCE & GEOGRAPHY", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which Article of the Indian Constitution guarantees equality before the law and equal protection of the laws?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Article 14", "value": "A"},
-      {"label": "B. Article 19", "value": "B"},
-      {"label": "C. Article 21", "value": "C"},
-      {"label": "D. Article 32", "value": "D"}
-    ],
-    "answerKey": "A"
-  },
-  {
-    "id": 22, "section": 2, "sectionTitle": "SECTION B — CIVICS, GOVERNANCE & GEOGRAPHY", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which constitutional body conducts elections to the Parliament and State Legislatures in India?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Union Public Service Commission", "value": "A"},
-      {"label": "B. Election Commission of India", "value": "B"},
-      {"label": "C. Finance Commission", "value": "C"},
-      {"label": "D. NITI Aayog", "value": "D"}
-    ],
-    "answerKey": "B"
-  },
-  {
-    "id": 23, "section": 2, "sectionTitle": "SECTION B — CIVICS, GOVERNANCE & GEOGRAPHY", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "A Money Bill can be introduced in which House of the Indian Parliament?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Rajya Sabha only", "value": "A"},
-      {"label": "B. Either House", "value": "B"},
-      {"label": "C. Lok Sabha only", "value": "C"},
-      {"label": "D. Joint sitting only", "value": "D"}
-    ],
-    "answerKey": "C"
-  },
-  {
-    "id": 24, "section": 2, "sectionTitle": "SECTION B — CIVICS, GOVERNANCE & GEOGRAPHY", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Who decides whether a Bill is a Money Bill in the Indian Parliament?",
-    "marks": 1,
-    "options": [
-      {"label": "A. President of India", "value": "A"},
-      {"label": "B. Prime Minister", "value": "B"},
-      {"label": "C. Chairman of Rajya Sabha", "value": "C"},
-      {"label": "D. Speaker of Lok Sabha", "value": "D"}
-    ],
-    "answerKey": "D"
-  },
-  {
-    "id": 25, "section": 2, "sectionTitle": "SECTION B — CIVICS, GOVERNANCE & GEOGRAPHY", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which writ is issued by a court to produce a detained person before it and examine the legality of detention?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Mandamus", "value": "A"},
-      {"label": "B. Certiorari", "value": "B"},
-      {"label": "C. Habeas Corpus", "value": "C"},
-      {"label": "D. Quo Warranto", "value": "D"}
-    ],
-    "answerKey": "C"
-  },
-  {
-    "id": 26, "section": 2, "sectionTitle": "SECTION B — CIVICS, GOVERNANCE & GEOGRAPHY", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "The Directive Principles of State Policy in the Indian Constitution were inspired mainly by the Constitution of:",
-    "marks": 1,
-    "options": [
-      {"label": "A. Ireland", "value": "A"},
-      {"label": "B. Canada", "value": "B"},
-      {"label": "C. Australia", "value": "C"},
-      {"label": "D. France", "value": "D"}
-    ],
-    "answerKey": "A"
-  },
-  {
-    "id": 27, "section": 2, "sectionTitle": "SECTION B — CIVICS, GOVERNANCE & GEOGRAPHY", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which is the largest Indian state by area?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Madhya Pradesh", "value": "A"},
-      {"label": "B. Maharashtra", "value": "B"},
-      {"label": "C. Uttar Pradesh", "value": "C"},
-      {"label": "D. Rajasthan", "value": "D"}
-    ],
-    "answerKey": "D"
-  },
-  {
-    "id": 28, "section": 2, "sectionTitle": "SECTION B — CIVICS, GOVERNANCE & GEOGRAPHY", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which Indian river is known for flowing through a rift valley between the Vindhya and Satpura ranges?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Godavari", "value": "A"},
-      {"label": "B. Narmada", "value": "B"},
-      {"label": "C. Mahanadi", "value": "C"},
-      {"label": "D. Kaveri", "value": "D"}
-    ],
-    "answerKey": "B"
-  },
-  {
-    "id": 29, "section": 2, "sectionTitle": "SECTION B — CIVICS, GOVERNANCE & GEOGRAPHY", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which pass connects Srinagar with Leh through the Himalayan region?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Nathu La", "value": "A"},
-      {"label": "B. Bomdi La", "value": "B"},
-      {"label": "C. Zoji La", "value": "C"},
-      {"label": "D. Shipki La", "value": "D"}
-    ],
-    "answerKey": "C"
-  },
-  {
-    "id": 30, "section": 2, "sectionTitle": "SECTION B — CIVICS, GOVERNANCE & GEOGRAPHY", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "The Tropic of Cancer passes through how many Indian states?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Six", "value": "A"},
-      {"label": "B. Seven", "value": "B"},
-      {"label": "C. Nine", "value": "C"},
-      {"label": "D. Eight", "value": "D"}
-    ],
-    "answerKey": "D"
-  },
-  {
-    "id": 31, "section": 2, "sectionTitle": "SECTION B — CIVICS, GOVERNANCE & GEOGRAPHY", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which Indian state has the longest coastline?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Andhra Pradesh", "value": "A"},
-      {"label": "B. Gujarat", "value": "B"},
-      {"label": "C. Tamil Nadu", "value": "C"},
-      {"label": "D. Maharashtra", "value": "D"}
-    ],
-    "answerKey": "B"
-  },
-  {
-    "id": 32, "section": 2, "sectionTitle": "SECTION B — CIVICS, GOVERNANCE & GEOGRAPHY", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which of the following is the correct reason for the occurrence of seasons on Earth?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Earth's varying distance from the Sun alone", "value": "A"},
-      {"label": "B. Changes in the Moon's orbit", "value": "B"},
-      {"label": "C. Earth's axial tilt combined with its revolution around the Sun", "value": "C"},
-      {"label": "D. Changes in the Sun's rotation", "value": "D"}
-    ],
-    "answerKey": "C"
-  },
-  {
-    "id": 33, "section": 2, "sectionTitle": "SECTION B — CIVICS, GOVERNANCE & GEOGRAPHY", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which imaginary line is located at 0° longitude?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Equator", "value": "A"},
-      {"label": "B. International Date Line", "value": "B"},
-      {"label": "C. Tropic of Capricorn", "value": "C"},
-      {"label": "D. Prime Meridian", "value": "D"}
-    ],
-    "answerKey": "D"
-  },
-  {
-    "id": 34, "section": 2, "sectionTitle": "SECTION B — CIVICS, GOVERNANCE & GEOGRAPHY", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which ocean is the deepest and largest ocean on Earth?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Pacific Ocean", "value": "A"},
-      {"label": "B. Atlantic Ocean", "value": "B"},
-      {"label": "C. Indian Ocean", "value": "C"},
-      {"label": "D. Southern Ocean", "value": "D"}
-    ],
-    "answerKey": "A"
-  },
-  {
-    "id": 35, "section": 2, "sectionTitle": "SECTION B — CIVICS, GOVERNANCE & GEOGRAPHY", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which country shares the longest international land border with India?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Pakistan", "value": "A"},
-      {"label": "B. China", "value": "B"},
-      {"label": "C. Bangladesh", "value": "C"},
-      {"label": "D. Nepal", "value": "D"}
-    ],
-    "answerKey": "C"
-  },
-  {
-    "id": 36, "section": 2, "sectionTitle": "SECTION B — CIVICS, GOVERNANCE & GEOGRAPHY", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which strait separates India and Sri Lanka?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Bering Strait", "value": "A"},
-      {"label": "B. Palk Strait", "value": "B"},
-      {"label": "C. Malacca Strait", "value": "C"},
-      {"label": "D. Hormuz Strait", "value": "D"}
-    ],
-    "answerKey": "B"
-  },
-  {
-    "id": 37, "section": 2, "sectionTitle": "SECTION B — CIVICS, GOVERNANCE & GEOGRAPHY", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "The headquarters of the Supreme Court of India is located in:",
-    "marks": 1,
-    "options": [
-      {"label": "A. Mumbai", "value": "A"},
-      {"label": "B. Kolkata", "value": "B"},
-      {"label": "C. New Delhi", "value": "C"},
-      {"label": "D. Prayagraj", "value": "D"}
-    ],
-    "answerKey": "C"
-  },
-  {
-    "id": 38, "section": 2, "sectionTitle": "SECTION B — CIVICS, GOVERNANCE & GEOGRAPHY", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which institution is primarily responsible for auditing the accounts of the Union and State governments in India?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Reserve Bank of India", "value": "A"},
-      {"label": "B. Finance Commission", "value": "B"},
-      {"label": "C. Election Commission", "value": "C"},
-      {"label": "D. Comptroller and Auditor General of India", "value": "D"}
-    ],
-    "answerKey": "D"
-  },
-  {
-    "id": 39, "section": 2, "sectionTitle": "SECTION B — CIVICS, GOVERNANCE & GEOGRAPHY", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which layer of the atmosphere contains most of the ozone layer?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Troposphere", "value": "A"},
-      {"label": "B. Stratosphere", "value": "B"},
-      {"label": "C. Mesosphere", "value": "C"},
-      {"label": "D. Thermosphere", "value": "D"}
-    ],
-    "answerKey": "B"
-  },
-  {
-    "id": 40, "section": 2, "sectionTitle": "SECTION B — CIVICS, GOVERNANCE & GEOGRAPHY", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which type of rainfall occurs when moist air is forced to rise over a mountain barrier?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Convectional rainfall", "value": "A"},
-      {"label": "B. Cyclonic rainfall", "value": "B"},
-      {"label": "C. Frontal rainfall", "value": "C"},
-      {"label": "D. Orographic rainfall", "value": "D"}
-    ],
-    "answerKey": "D"
-  },
-  {
-    "id": 41, "section": 2, "sectionTitle": "SECTION B — CIVICS, GOVERNANCE & GEOGRAPHY", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which constitutional amendment reduced the voting age in India from 21 years to 18 years?",
-    "marks": 1,
-    "options": [
-      {"label": "A. 42nd Amendment", "value": "A"},
-      {"label": "B. 44th Amendment", "value": "B"},
-      {"label": "C. 61st Amendment", "value": "C"},
-      {"label": "D. 73rd Amendment", "value": "D"}
-    ],
-    "answerKey": "C"
-  },
-  {
-    "id": 42, "section": 2, "sectionTitle": "SECTION B — CIVICS, GOVERNANCE & GEOGRAPHY", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which schedule of the Indian Constitution deals with the allocation of seats in the Rajya Sabha?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Fourth Schedule", "value": "A"},
-      {"label": "B. Fifth Schedule", "value": "B"},
-      {"label": "C. Seventh Schedule", "value": "C"},
-      {"label": "D. Tenth Schedule", "value": "D"}
-    ],
-    "answerKey": "A"
-  },
-  {
-    "id": 43, "section": 2, "sectionTitle": "SECTION B — CIVICS, GOVERNANCE & GEOGRAPHY", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which Indian state is traditionally associated with the origin of the classical dance form Sattriya?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Manipur", "value": "A"},
-      {"label": "B. Assam", "value": "B"},
-      {"label": "C. Odisha", "value": "C"},
-      {"label": "D. Karnataka", "value": "D"}
-    ],
-    "answerKey": "B"
-  },
-  {
-    "id": 44, "section": 2, "sectionTitle": "SECTION B — CIVICS, GOVERNANCE & GEOGRAPHY", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which Indian state has the highest number of Lok Sabha constituencies?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Maharashtra", "value": "A"},
-      {"label": "B. Bihar", "value": "B"},
-      {"label": "C. West Bengal", "value": "C"},
-      {"label": "D. Uttar Pradesh", "value": "D"}
-    ],
-    "answerKey": "D"
-  },
-  {
-    "id": 45, "section": 2, "sectionTitle": "SECTION B — CIVICS, GOVERNANCE & GEOGRAPHY", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which river is often called the 'Sorrow of Bihar' because of its recurring floods?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Kosi", "value": "A"},
-      {"label": "B. Son", "value": "B"},
-      {"label": "C. Gandak", "value": "C"},
-      {"label": "D. Damodar", "value": "D"}
-    ],
-    "answerKey": "A"
-  },
+document.addEventListener('copy', function(e) {
+    e.preventDefault();
+});
 
-  // SECTION C — SCIENCE, TECHNOLOGY & ENVIRONMENT
-  {
-    "id": 46, "section": 3, "sectionTitle": "SECTION C — SCIENCE, TECHNOLOGY & ENVIRONMENT", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which phenomenon explains why the sky appears blue during the day?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Reflection", "value": "A"},
-      {"label": "B. Refraction", "value": "B"},
-      {"label": "C. Rayleigh scattering", "value": "C"},
-      {"label": "D. Total internal reflection", "value": "D"}
-    ],
-    "answerKey": "C"
-  },
-  {
-    "id": 47, "section": 3, "sectionTitle": "SECTION C — SCIENCE, TECHNOLOGY & ENVIRONMENT", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which subatomic particle determines the atomic number of an element?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Neutron", "value": "A"},
-      {"label": "B. Proton", "value": "B"},
-      {"label": "C. Electron", "value": "C"},
-      {"label": "D. Positron", "value": "D"}
-    ],
-    "answerKey": "B"
-  },
-  {
-    "id": 48, "section": 3, "sectionTitle": "SECTION C — SCIENCE, TECHNOLOGY & ENVIRONMENT", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which gas is primarily responsible for the chemical weathering of limestone in the formation of many caves?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Oxygen", "value": "A"},
-      {"label": "B. Nitrogen", "value": "B"},
-      {"label": "C. Hydrogen", "value": "C"},
-      {"label": "D. Carbon dioxide dissolved in water", "value": "D"}
-    ],
-    "answerKey": "D"
-  },
-  {
-    "id": 49, "section": 3, "sectionTitle": "SECTION C — SCIENCE, TECHNOLOGY & ENVIRONMENT", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which cell organelle contains its own DNA and is commonly described as the powerhouse of the cell?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Mitochondrion", "value": "A"},
-      {"label": "B. Golgi apparatus", "value": "B"},
-      {"label": "C. Lysosome", "value": "C"},
-      {"label": "D. Ribosome", "value": "D"}
-    ],
-    "answerKey": "A"
-  },
-  {
-    "id": 50, "section": 3, "sectionTitle": "SECTION C — SCIENCE, TECHNOLOGY & ENVIRONMENT", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "What is the SI unit of electric charge?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Ampere", "value": "A"},
-      {"label": "B. Coulomb", "value": "B"},
-      {"label": "C. Volt", "value": "C"},
-      {"label": "D. Ohm", "value": "D"}
-    ],
-    "answerKey": "B"
-  },
-  {
-    "id": 51, "section": 3, "sectionTitle": "SECTION C — SCIENCE, TECHNOLOGY & ENVIRONMENT", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which principle explains the upward force exerted by a fluid on an immersed object?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Pascal's law", "value": "A"},
-      {"label": "B. Newton's third law", "value": "B"},
-      {"label": "C. Archimedes' principle", "value": "C"},
-      {"label": "D. Hooke's law", "value": "D"}
-    ],
-    "answerKey": "C"
-  },
-  {
-    "id": 52, "section": 3, "sectionTitle": "SECTION C — SCIENCE, TECHNOLOGY & ENVIRONMENT", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which part of the human brain is primarily responsible for maintaining balance and coordination of voluntary movements?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Cerebrum", "value": "A"},
-      {"label": "B. Medulla oblongata", "value": "B"},
-      {"label": "C. Hypothalamus", "value": "C"},
-      {"label": "D. Cerebellum", "value": "D"}
-    ],
-    "answerKey": "D"
-  },
-  {
-    "id": 53, "section": 3, "sectionTitle": "SECTION C — SCIENCE, TECHNOLOGY & ENVIRONMENT", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which blood vessels carry oxygenated blood from the lungs to the heart?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Pulmonary veins", "value": "A"},
-      {"label": "B. Pulmonary arteries", "value": "B"},
-      {"label": "C. Venae cavae", "value": "C"},
-      {"label": "D. Coronary arteries", "value": "D"}
-    ],
-    "answerKey": "A"
-  },
-  {
-    "id": 54, "section": 3, "sectionTitle": "SECTION C — SCIENCE, TECHNOLOGY & ENVIRONMENT", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which of the following is a greenhouse gas with a significantly greater heat-trapping effect per molecule than carbon dioxide over a 100-year period?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Oxygen", "value": "A"},
-      {"label": "B. Methane", "value": "B"},
-      {"label": "C. Argon", "value": "C"},
-      {"label": "D. Neon", "value": "D"}
-    ],
-    "answerKey": "B"
-  },
-  {
-    "id": 55, "section": 3, "sectionTitle": "SECTION C — SCIENCE, TECHNOLOGY & ENVIRONMENT", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "The ozone layer protects life on Earth primarily by absorbing:",
-    "marks": 1,
-    "options": [
-      {"label": "A. Infrared radiation", "value": "A"},
-      {"label": "B. Radio waves", "value": "B"},
-      {"label": "C. Ultraviolet radiation", "value": "C"},
-      {"label": "D. Visible green light", "value": "D"}
-    ],
-    "answerKey": "C"
-  },
-  {
-    "id": 56, "section": 3, "sectionTitle": "SECTION C — SCIENCE, TECHNOLOGY & ENVIRONMENT", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which scientific instrument is used to measure atmospheric pressure?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Hygrometer", "value": "A"},
-      {"label": "B. Anemometer", "value": "B"},
-      {"label": "C. Seismograph", "value": "C"},
-      {"label": "D. Barometer", "value": "D"}
-    ],
-    "answerKey": "D"
-  },
-  {
-    "id": 57, "section": 3, "sectionTitle": "SECTION C — SCIENCE, TECHNOLOGY & ENVIRONMENT", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which scientist formulated the three laws of planetary motion?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Johannes Kepler", "value": "A"},
-      {"label": "B. Galileo Galilei", "value": "B"},
-      {"label": "C. Isaac Newton", "value": "C"},
-      {"label": "D. Nicolaus Copernicus", "value": "D"}
-    ],
-    "answerKey": "A"
-  },
-  {
-    "id": 58, "section": 3, "sectionTitle": "SECTION C — SCIENCE, TECHNOLOGY & ENVIRONMENT", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which element is the most abundant by mass in the Earth's crust?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Silicon", "value": "A"},
-      {"label": "B. Oxygen", "value": "B"},
-      {"label": "C. Aluminium", "value": "C"},
-      {"label": "D. Iron", "value": "D"}
-    ],
-    "answerKey": "B"
-  },
-  {
-    "id": 59, "section": 3, "sectionTitle": "SECTION C — SCIENCE, TECHNOLOGY & ENVIRONMENT", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which process converts atmospheric nitrogen into compounds that plants can use?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Transpiration", "value": "A"},
-      {"label": "B. Photosynthesis", "value": "B"},
-      {"label": "C. Nitrogen fixation", "value": "C"},
-      {"label": "D. Fermentation", "value": "D"}
-    ],
-    "answerKey": "C"
-  },
-  {
-    "id": 60, "section": 3, "sectionTitle": "SECTION C — SCIENCE, TECHNOLOGY & ENVIRONMENT", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which renewable energy technology directly converts sunlight into electrical energy using semiconductor cells?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Wind turbine", "value": "A"},
-      {"label": "B. Hydroelectric generator", "value": "B"},
-      {"label": "C. Geothermal turbine", "value": "C"},
-      {"label": "D. Photovoltaic cell", "value": "D"}
-    ],
-    "answerKey": "D"
-  },
-  {
-    "id": 61, "section": 3, "sectionTitle": "SECTION C — SCIENCE, TECHNOLOGY & ENVIRONMENT", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which phenomenon causes the apparent bending of a pencil partially immersed in water?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Diffraction", "value": "A"},
-      {"label": "B. Refraction", "value": "B"},
-      {"label": "C. Dispersion", "value": "C"},
-      {"label": "D. Polarisation", "value": "D"}
-    ],
-    "answerKey": "B"
-  },
-  {
-    "id": 62, "section": 3, "sectionTitle": "SECTION C — SCIENCE, TECHNOLOGY & ENVIRONMENT", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which component of blood transports most of the oxygen from the lungs to body tissues?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Platelets", "value": "A"},
-      {"label": "B. Plasma", "value": "B"},
-      {"label": "C. White blood cells", "value": "C"},
-      {"label": "D. Red blood cells", "value": "D"}
-    ],
-    "answerKey": "D"
-  },
-  {
-    "id": 63, "section": 3, "sectionTitle": "SECTION C — SCIENCE, TECHNOLOGY & ENVIRONMENT", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which type of microorganism is responsible for malaria?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Plasmodium", "value": "A"},
-      {"label": "B. Salmonella", "value": "B"},
-      {"label": "C. Lactobacillus", "value": "C"},
-      {"label": "D. Rhizobium", "value": "D"}
-    ],
-    "answerKey": "A"
-  },
-  {
-    "id": 64, "section": 3, "sectionTitle": "SECTION C — SCIENCE, TECHNOLOGY & ENVIRONMENT", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which international agreement is specifically associated with phasing out ozone-depleting substances such as CFCs?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Kyoto Protocol", "value": "A"},
-      {"label": "B. Paris Agreement", "value": "B"},
-      {"label": "C. Montreal Protocol", "value": "C"},
-      {"label": "D. Ramsar Convention", "value": "D"}
-    ],
-    "answerKey": "C"
-  },
-  {
-    "id": 65, "section": 3, "sectionTitle": "SECTION C — SCIENCE, TECHNOLOGY & ENVIRONMENT", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which of these is an example of a decomposer in an ecosystem?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Grass", "value": "A"},
-      {"label": "B. Mushroom", "value": "B"},
-      {"label": "C. Deer", "value": "C"},
-      {"label": "D. Eagle", "value": "D"}
-    ],
-    "answerKey": "B"
-  },
+document.addEventListener('cut', function(e) {
+    e.preventDefault();
+});
 
-  // SECTION D — WORLD KNOWLEDGE, ECONOMICS & INTERNATIONAL ORGANISATIONS
-  {
-    "id": 66, "section": 4, "sectionTitle": "SECTION D — WORLD KNOWLEDGE & INTERNATIONAL AFFAIRS", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Where is the headquarters of the International Court of Justice located?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Geneva", "value": "A"},
-      {"label": "B. New York", "value": "B"},
-      {"label": "C. Vienna", "value": "C"},
-      {"label": "D. The Hague", "value": "D"}
-    ],
-    "answerKey": "D"
-  },
-  {
-    "id": 67, "section": 4, "sectionTitle": "SECTION D — WORLD KNOWLEDGE & INTERNATIONAL AFFAIRS", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which UN specialised agency is primarily concerned with international public health?",
-    "marks": 1,
-    "options": [
-      {"label": "A. UNESCO", "value": "A"},
-      {"label": "B. WHO", "value": "B"},
-      {"label": "C. ILO", "value": "C"},
-      {"label": "D. FAO", "value": "D"}
-    ],
-    "answerKey": "B"
-  },
-  {
-    "id": 68, "section": 4, "sectionTitle": "SECTION D — WORLD KNOWLEDGE & INTERNATIONAL AFFAIRS", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which organisation publishes the Human Development Report?",
-    "marks": 1,
-    "options": [
-      {"label": "A. World Trade Organization", "value": "A"},
-      {"label": "B. International Monetary Fund", "value": "B"},
-      {"label": "C. United Nations Development Programme", "value": "C"},
-      {"label": "D. World Bank", "value": "D"}
-    ],
-    "answerKey": "C"
-  },
-  {
-    "id": 69, "section": 4, "sectionTitle": "SECTION D — WORLD KNOWLEDGE & INTERNATIONAL AFFAIRS", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which country is home to the ancient city of Petra?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Jordan", "value": "A"},
-      {"label": "B. Lebanon", "value": "B"},
-      {"label": "C. Egypt", "value": "C"},
-      {"label": "D. Iraq", "value": "D"}
-    ],
-    "answerKey": "A"
-  },
-  {
-    "id": 70, "section": 4, "sectionTitle": "SECTION D — WORLD KNOWLEDGE & INTERNATIONAL AFFAIRS", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which strait connects the Persian Gulf with the Gulf of Oman?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Bosporus Strait", "value": "A"},
-      {"label": "B. Strait of Gibraltar", "value": "B"},
-      {"label": "C. Bab-el-Mandeb", "value": "C"},
-      {"label": "D. Strait of Hormuz", "value": "D"}
-    ],
-    "answerKey": "D"
-  },
-  {
-    "id": 71, "section": 4, "sectionTitle": "SECTION D — WORLD KNOWLEDGE & INTERNATIONAL AFFAIRS", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which economic term describes a sustained general increase in the prices of goods and services?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Deflation", "value": "A"},
-      {"label": "B. Inflation", "value": "B"},
-      {"label": "C. Depreciation", "value": "C"},
-      {"label": "D. Recession", "value": "D"}
-    ],
-    "answerKey": "B"
-  },
-  {
-    "id": 72, "section": 4, "sectionTitle": "SECTION D — WORLD KNOWLEDGE & INTERNATIONAL AFFAIRS", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which institution is known as the lender of last resort in India's banking system?",
-    "marks": 1,
-    "options": [
-      {"label": "A. State Bank of India", "value": "A"},
-      {"label": "B. NABARD", "value": "B"},
-      {"label": "C. Reserve Bank of India", "value": "C"},
-      {"label": "D. SEBI", "value": "D"}
-    ],
-    "answerKey": "C"
-  },
-  {
-    "id": 73, "section": 4, "sectionTitle": "SECTION D — WORLD KNOWLEDGE & INTERNATIONAL AFFAIRS", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which currency is used by Japan?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Yuan", "value": "A"},
-      {"label": "B. Won", "value": "B"},
-      {"label": "C. Ringgit", "value": "C"},
-      {"label": "D. Yen", "value": "D"}
-    ],
-    "answerKey": "D"
-  },
-  {
-    "id": 74, "section": 4, "sectionTitle": "SECTION D — WORLD KNOWLEDGE & INTERNATIONAL AFFAIRS", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which of the following countries is NOT a permanent member of the UN Security Council?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Germany", "value": "A"},
-      {"label": "B. France", "value": "B"},
-      {"label": "C. China", "value": "C"},
-      {"label": "D. United Kingdom", "value": "D"}
-    ],
-    "answerKey": "A"
-  },
-  {
-    "id": 75, "section": 4, "sectionTitle": "SECTION D — WORLD KNOWLEDGE & INTERNATIONAL AFFAIRS", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "The headquarters of the International Atomic Energy Agency is located in:",
-    "marks": 1,
-    "options": [
-      {"label": "A. Paris", "value": "A"},
-      {"label": "B. Vienna", "value": "B"},
-      {"label": "C. Geneva", "value": "C"},
-      {"label": "D. Rome", "value": "D"}
-    ],
-    "answerKey": "B"
-  },
-  {
-    "id": 76, "section": 4, "sectionTitle": "SECTION D — WORLD KNOWLEDGE & INTERNATIONAL AFFAIRS", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which economic concept refers to the value of the next best alternative that is given up when a choice is made?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Marginal utility", "value": "A"},
-      {"label": "B. Fixed cost", "value": "B"},
-      {"label": "C. Opportunity cost", "value": "C"},
-      {"label": "D. Consumer surplus", "value": "D"}
-    ],
-    "answerKey": "C"
-  },
-  {
-    "id": 77, "section": 4, "sectionTitle": "SECTION D — WORLD KNOWLEDGE & INTERNATIONAL AFFAIRS", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which continent contains the greatest number of sovereign countries?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Africa", "value": "A"},
-      {"label": "B. Europe", "value": "B"},
-      {"label": "C. Asia", "value": "C"},
-      {"label": "D. South America", "value": "D"}
-    ],
-    "answerKey": "A"
-  },
-  {
-    "id": 78, "section": 4, "sectionTitle": "SECTION D — WORLD KNOWLEDGE & INTERNATIONAL AFFAIRS", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which international organisation administers the rules governing global trade between nations?",
-    "marks": 1,
-    "options": [
-      {"label": "A. International Labour Organization", "value": "A"},
-      {"label": "B. World Trade Organization", "value": "B"},
-      {"label": "C. World Health Organization", "value": "C"},
-      {"label": "D. International Civil Aviation Organization", "value": "D"}
-    ],
-    "answerKey": "B"
-  },
-  {
-    "id": 79, "section": 4, "sectionTitle": "SECTION D — WORLD KNOWLEDGE & INTERNATIONAL AFFAIRS", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which country is separated from mainland Europe by the English Channel?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Portugal", "value": "A"},
-      {"label": "B. Denmark", "value": "B"},
-      {"label": "C. United Kingdom", "value": "C"},
-      {"label": "D. Norway", "value": "D"}
-    ],
-    "answerKey": "C"
-  },
-  {
-    "id": 80, "section": 4, "sectionTitle": "SECTION D — WORLD KNOWLEDGE & INTERNATIONAL AFFAIRS", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which organisation is responsible for maintaining international civil aviation standards?",
-    "marks": 1,
-    "options": [
-      {"label": "A. IMO", "value": "A"},
-      {"label": "B. WMO", "value": "B"},
-      {"label": "C. ITU", "value": "C"},
-      {"label": "D. ICAO", "value": "D"}
-    ],
-    "answerKey": "D"
-  },
+document.addEventListener('paste', function(e) {
+    e.preventDefault();
+});
 
-  // SECTION E — DIGITAL LITERACY, SPORTS, CULTURE & APPLIED KNOWLEDGE
-  {
-    "id": 81, "section": 5, "sectionTitle": "SECTION E — TECHNOLOGY, SPORTS, CULTURE & APPLIED KNOWLEDGE", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "What does the acronym URL stand for in internet terminology?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Uniform Resource Locator", "value": "A"},
-      {"label": "B. Universal Reference Link", "value": "B"},
-      {"label": "C. Unified Routing Language", "value": "C"},
-      {"label": "D. User Retrieval Location", "value": "D"}
-    ],
-    "answerKey": "A"
-  },
-  {
-    "id": 82, "section": 5, "sectionTitle": "SECTION E — TECHNOLOGY, SPORTS, CULTURE & APPLIED KNOWLEDGE", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which protocol is primarily used to securely encrypt communication between a web browser and a website?",
-    "marks": 1,
-    "options": [
-      {"label": "A. FTP", "value": "A"},
-      {"label": "B. HTTPS using TLS", "value": "B"},
-      {"label": "C. SMTP", "value": "C"},
-      {"label": "D. HTTP without encryption", "value": "D"}
-    ],
-    "answerKey": "B"
-  },
-  {
-    "id": 83, "section": 5, "sectionTitle": "SECTION E — TECHNOLOGY, SPORTS, CULTURE & APPLIED KNOWLEDGE", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "In computing, what is the primary function of RAM?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Permanent archival storage", "value": "A"},
-      {"label": "B. Power regulation", "value": "B"},
-      {"label": "C. Temporary working memory for active programs and data", "value": "C"},
-      {"label": "D. Printing documents", "value": "D"}
-    ],
-    "answerKey": "C"
-  },
-  {
-    "id": 84, "section": 5, "sectionTitle": "SECTION E — TECHNOLOGY, SPORTS, CULTURE & APPLIED KNOWLEDGE", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which of the following best describes phishing in cybersecurity?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Compressing digital files", "value": "A"},
-      {"label": "B. Updating an operating system", "value": "B"},
-      {"label": "C. Encrypting a hard drive", "value": "C"},
-      {"label": "D. Deceptively attempting to obtain sensitive information", "value": "D"}
-    ],
-    "answerKey": "D"
-  },
-  {
-    "id": 85, "section": 5, "sectionTitle": "SECTION E — TECHNOLOGY, SPORTS, CULTURE & APPLIED KNOWLEDGE", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which chess piece is the only one that can jump over other pieces?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Knight", "value": "A"},
-      {"label": "B. Bishop", "value": "B"},
-      {"label": "C. Rook", "value": "C"},
-      {"label": "D. Queen", "value": "D"}
-    ],
-    "answerKey": "A"
-  },
-  {
-    "id": 86, "section": 5, "sectionTitle": "SECTION E — TECHNOLOGY, SPORTS, CULTURE & APPLIED KNOWLEDGE", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "In which sport is the term 'love' used to indicate a score of zero?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Cricket", "value": "A"},
-      {"label": "B. Tennis", "value": "B"},
-      {"label": "C. Hockey", "value": "C"},
-      {"label": "D. Basketball", "value": "D"}
-    ],
-    "answerKey": "B"
-  },
-  {
-    "id": 87, "section": 5, "sectionTitle": "SECTION E — TECHNOLOGY, SPORTS, CULTURE & APPLIED KNOWLEDGE", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "The Thomas Cup is an international championship associated with which sport?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Table tennis", "value": "A"},
-      {"label": "B. Lawn tennis", "value": "B"},
-      {"label": "C. Badminton", "value": "C"},
-      {"label": "D. Squash", "value": "D"}
-    ],
-    "answerKey": "C"
-  },
-  {
-    "id": 88, "section": 5, "sectionTitle": "SECTION E — TECHNOLOGY, SPORTS, CULTURE & APPLIED KNOWLEDGE", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which Indian mathematician is associated with the discovery of the Hardy–Ramanujan number 1729?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Aryabhata", "value": "A"},
-      {"label": "B. Brahmagupta", "value": "B"},
-      {"label": "C. Bhaskara II", "value": "C"},
-      {"label": "D. Srinivasa Ramanujan", "value": "D"}
-    ],
-    "answerKey": "D"
-  },
-  {
-    "id": 89, "section": 5, "sectionTitle": "SECTION E — TECHNOLOGY, SPORTS, CULTURE & APPLIED KNOWLEDGE", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which Indian instrument is classified as a bowed string instrument?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Sarangi", "value": "A"},
-      {"label": "B. Sitar", "value": "B"},
-      {"label": "C. Santoor", "value": "C"},
-      {"label": "D. Veena", "value": "D"}
-    ],
-    "answerKey": "A"
-  },
-  {
-    "id": 90, "section": 5, "sectionTitle": "SECTION E — TECHNOLOGY, SPORTS, CULTURE & APPLIED KNOWLEDGE", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which international sporting event is held every four years and features athletes representing their countries in summer and winter editions?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Commonwealth Games", "value": "A"},
-      {"label": "B. Olympic Games", "value": "B"},
-      {"label": "C. Asian Games", "value": "C"},
-      {"label": "D. FIFA World Cup", "value": "D"}
-    ],
-    "answerKey": "B"
-  },
-  {
-    "id": 91, "section": 5, "sectionTitle": "SECTION E — TECHNOLOGY, SPORTS, CULTURE & APPLIED KNOWLEDGE", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "What does the term 'biodiversity hotspot' refer to?",
-    "marks": 1,
-    "options": [
-      {"label": "A. An area with unusually high temperatures", "value": "A"},
-      {"label": "B. A region with extensive urban development", "value": "B"},
-      {"label": "C. A region with exceptional endemic biodiversity facing significant habitat loss", "value": "C"},
-      {"label": "D. A region with no human settlements", "value": "D"}
-    ],
-    "answerKey": "C"
-  },
-  {
-    "id": 92, "section": 5, "sectionTitle": "SECTION E — TECHNOLOGY, SPORTS, CULTURE & APPLIED KNOWLEDGE", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which organisation maintains the World Heritage List?",
-    "marks": 1,
-    "options": [
-      {"label": "A. UNICEF", "value": "A"},
-      {"label": "B. WHO", "value": "B"},
-      {"label": "C. WTO", "value": "C"},
-      {"label": "D. UNESCO", "value": "D"}
-    ],
-    "answerKey": "D"
-  },
-  {
-    "id": 93, "section": 5, "sectionTitle": "SECTION E — TECHNOLOGY, SPORTS, CULTURE & APPLIED KNOWLEDGE", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which of the following is the most appropriate first response when an unknown person requests your banking OTP?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Do not share it and report the suspicious request", "value": "A"},
-      {"label": "B. Share it if the person knows your name", "value": "B"},
-      {"label": "C. Send it through a messaging application", "value": "C"},
-      {"label": "D. Share it after receiving a second call", "value": "D"}
-    ],
-    "answerKey": "A"
-  },
-  {
-    "id": 94, "section": 5, "sectionTitle": "SECTION E — TECHNOLOGY, SPORTS, CULTURE & APPLIED KNOWLEDGE", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which international body assigns country-code top-level domains such as .in and .uk through the global domain-name system?",
-    "marks": 1,
-    "options": [
-      {"label": "A. IEEE", "value": "A"},
-      {"label": "B. ICANN", "value": "B"},
-      {"label": "C. UNESCO", "value": "C"},
-      {"label": "D. Interpol", "value": "D"}
-    ],
-    "answerKey": "B"
-  },
-  {
-    "id": 95, "section": 5, "sectionTitle": "SECTION E — TECHNOLOGY, SPORTS, CULTURE & APPLIED KNOWLEDGE", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which of these is the correct principle of the scientific method?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Accepting the first explanation without testing", "value": "A"},
-      {"label": "B. Rejecting observations that disagree with expectations", "value": "B"},
-      {"label": "C. Formulating testable hypotheses and evaluating them using evidence", "value": "C"},
-      {"label": "D. Replacing measurements with personal opinions", "value": "D"}
-    ],
-    "answerKey": "C"
-  },
-  {
-    "id": 96, "section": 5, "sectionTitle": "SECTION E — TECHNOLOGY, SPORTS, CULTURE & APPLIED KNOWLEDGE", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which international convention is specifically concerned with the conservation of wetlands?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Basel Convention", "value": "A"},
-      {"label": "B. CITES", "value": "B"},
-      {"label": "C. Vienna Convention", "value": "C"},
-      {"label": "D. Ramsar Convention", "value": "D"}
-    ],
-    "answerKey": "D"
-  },
-  {
-    "id": 97, "section": 5, "sectionTitle": "SECTION E — TECHNOLOGY, SPORTS, CULTURE & APPLIED KNOWLEDGE", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which Indian space mission was the first to make a successful soft landing near the Moon's south polar region?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Chandrayaan-3", "value": "A"},
-      {"label": "B. Chandrayaan-1", "value": "B"},
-      {"label": "C. Mangalyaan", "value": "C"},
-      {"label": "D. Astrosat", "value": "D"}
-    ],
-    "answerKey": "A"
-  },
-  {
-    "id": 98, "section": 5, "sectionTitle": "SECTION E — TECHNOLOGY, SPORTS, CULTURE & APPLIED KNOWLEDGE", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which Indian classical language is associated with the ancient Sangam literary tradition?",
-    "marks": 1,
-    "options": [
-      {"label": "A. Sanskrit", "value": "A"},
-      {"label": "B. Tamil", "value": "B"},
-      {"label": "C. Pali", "value": "C"},
-      {"label": "D. Prakrit", "value": "D"}
-    ],
-    "answerKey": "B"
-  },
-  {
-    "id": 99, "section": 5, "sectionTitle": "SECTION E — TECHNOLOGY, SPORTS, CULTURE & APPLIED KNOWLEDGE", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "Which of the following best explains the term 'carbon footprint'?",
-    "marks": 1,
-    "options": [
-      {"label": "A. The amount of oxygen produced by a forest", "value": "A"},
-      {"label": "B. The total area occupied by a carbon deposit", "value": "B"},
-      {"label": "C. The total greenhouse gas emissions associated with an activity, person or organisation", "value": "C"},
-      {"label": "D. The weight of carbon in a mineral sample", "value": "D"}
-    ],
-    "answerKey": "C"
-  },
-  {
-    "id": 100, "section": 5, "sectionTitle": "SECTION E — TECHNOLOGY, SPORTS, CULTURE & APPLIED KNOWLEDGE", "subject": "GENERAL KNOWLEDGE", "type": "mcq",
-    "prompt": "In an emergency, which internationally recognised telephone number can be dialled for integrated emergency assistance in India?",
-    "marks": 1,
-    "options": [
-      {"label": "A. 100", "value": "A"},
-      {"label": "B. 101", "value": "B"},
-      {"label": "C. 108", "value": "C"},
-      {"label": "D. 112", "value": "D"}
-    ],
-    "answerKey": "D"
+document.addEventListener('dragstart', function(e) {
+    e.preventDefault();
+});
+
+// BLOCK COMMON KEYBOARD SHORTCUTS
+
+document.addEventListener('keydown', function(e) {
+
+    const key = e.key.toLowerCase();
+
+    if (
+        (e.ctrlKey || e.metaKey) &&
+        ['c', 'x', 'v', 'a', 's', 'p', 'u'].includes(key)
+    ) {
+        e.preventDefault();
+        e.stopPropagation();
+    }
+
+    // BLOCK PRINT SCREEN KEY EVENT WHERE SUPPORTED
+    if (e.key === 'PrintScreen') {
+        e.preventDefault();
+    }
+
+    // BLOCK F12 AND COMMON DEVELOPER SHORTCUTS
+    if (
+        e.key === 'F12' ||
+        ((e.ctrlKey || e.metaKey) &&
+        e.shiftKey &&
+        ['i', 'j', 'c'].includes(key))
+    ) {
+        e.preventDefault();
+        e.stopPropagation();
+    }
+
+});
+const OPEN_MS = Date.parse(PORTAL_OPENS_AT);
+const CLOSE_MS = Date.parse(PORTAL_CLOSES_AT);
+let currentCandidate = null;
+let scheduleTimer = null;
+
+function validSchedule(){
+  return Number.isFinite(OPEN_MS) && Number.isFinite(CLOSE_MS) && CLOSE_MS > OPEN_MS;
+}
+function formatIST(value){
+  return new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Kolkata',day:'2-digit',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:true}).format(new Date(value))+' (IST)';
+}
+function countdown(ms){
+  const total=Math.max(0,Math.ceil(ms/1000));
+  const d=Math.floor(total/86400),h=Math.floor(total%86400/3600),m=Math.floor(total%3600/60),s=total%60;
+  return (d?String(d).padStart(2,'0')+'D ':'')+[h,m,s].map(v=>String(v).padStart(2,'0')).join(':');
+}
+function showOnly(id){
+  ['openingPanel','authPanel','resultPanel','closedPanel'].forEach(panel=>$(panel)?.classList.add('hidden'));
+  $(id)?.classList.remove('hidden');
+}
+function updatePortal(){
+  if(!validSchedule()){
+    showOnly('openingPanel');
+    $('gateCaption').textContent='PORTAL SCHEDULE CONFIGURATION ERROR';
+    $('gateTimer').textContent='CHECK DATES';
+    $('openingDateText').textContent='THE OPENING DATE AND CLOSING DATE MUST BE VALID, AND THE CLOSING TIME MUST BE AFTER THE OPENING TIME.';
+    return;
   }
-];
-
-const EXAM_DAY = '2026-12-26';
-const IST = '+05:30';
-const LOGIN_AT = new Date(`${EXAM_DAY}T09:40:00${IST}`).getTime();
-const READING_AT = new Date(`${EXAM_DAY}T09:45:00${IST}`).getTime();
-const WRITING_AT = new Date(`${EXAM_DAY}T10:00:00${IST}`).getTime();
-const WRITING_END = new Date(`${EXAM_DAY}T12:00:00${IST}`).getTime();
-const MANUAL_SUBMIT_AT = new Date(`${EXAM_DAY}T11:00:00${IST}`).getTime();
-const STORE = 'nexus2026_dec20_v1_';
-const LOCK = 'nexus2026_dec20_lock_';
-const PANELS = ['authPanel','preExamPanel','waitPanel','welcomePanel','readingPanel','examPanel','donePanel'];
-let user=null, response={}, current=0, submitted=false, attempts=[], candidateEmail='';
-let activePanel='', scheduleInterval=null, readingStartedAt=null, writingStartedAt=null;
-let lockChannel = null;
-try { lockChannel = new BroadcastChannel('nexus_exam_lock_2026'); } catch(e) {}
-function showOnly(id) {
-  if (activePanel === id) return false;
-  PANELS.forEach(hide); show(id); activePanel=id; return true;
-}
-function closePortal() {
-  if (scheduleInterval) clearInterval(scheduleInterval);
-  document.body.classList.add('portal-closed');
-  document.querySelector('header')?.classList.add('hidden');
-  document.querySelector('main')?.classList.add('hidden');
-  document.querySelector('.footer')?.classList.add('hidden');
-  document.querySelectorAll('body > *').forEach(el => {
-    if (!['header','main'].includes(el.tagName.toLowerCase()) && !el.classList.contains('footer')) el.classList.add('hidden');
-  });
-  let panel = $('closedPanel');
-  if (!panel) {
-    panel = document.createElement('section');
-    panel.id='closedPanel'; panel.className='panel';
-    panel.innerHTML='<div class="eyebrow">OFFICIAL EXAMINATION STATUS</div><h2>EXAMINATION PORTAL CLOSED</h2><p>THE EXAMINATION WINDOW HAS ENDED. ALL THE CANDIDATE LOGIN, DASHBOARD, QUESTION PAPER AND RESPONSE SERVICES ARE NOW DISABLED. YOUR RESPONSE WILL BE SUBMITTED AUTOMATICALLY TO THE CISCE SERVER DATABASE AFTER THE EXAMINATION TIMER ENDS INCASE YOU HAVE NOT SUBMITTED IT MANUALLY.</p><p class="small">THE PORTAL IS NO LONGER ACCEPTING ACCESS OR SUBMISSIONS.</p>';
-    document.body.append(panel);
-  }
-  panel.classList.remove('hidden');
-}
-function clock(ms) {
-  const sec=Math.max(0,Math.ceil(ms/1000)), h=Math.floor(sec/3600), m=Math.floor(sec%3600/60), s=sec%60;
-  return [h,m,s].map(v=>String(v).padStart(2,'0')).join(':');
-}
-function validDate(v) {
-  const m=/^(\d{2})\/(\d{2})\/(\d{4})$/.exec(v); if(!m) return false;
-  const d=new Date(+m[3],+m[2]-1,+m[1]);
-  return d.getFullYear()===+m[3] && d.getMonth()===+m[2]-1 && d.getDate()===+m[1];
-}
-function recordKey(ht){return STORE+'candidate_'+ht;}
-function readRecord(ht){try{return JSON.parse(localStorage.getItem(recordKey(ht))||'null')}catch(e){return null}}
-function saveRecord(){
-  if(!user) return false;
-  try {
-    localStorage.setItem(recordKey(user.ht),JSON.stringify({candidate:{ht:user.ht,name:user.name},answers:response,submitted,updatedAt:Date.now(),email:candidateEmail}));
-    return true;
-  } catch(e){return false}
-}
-function updateGate(now){
-  showOnly('preExamPanel');
-  $('gateTimer').textContent=clock(LOGIN_AT-now);
-  status('gateStatus','CANDIDATE LOGIN OPENS AT 9:40 A.M. IST ON 26TH DECEMBER, 2026.');
-}
-function updateWait(now){
-  showOnly('waitPanel'); $('waitTimer').textContent=clock(READING_AT-now);
-  status('waitTitle','QUESTION PAPER ACCESS OPENS IN');
-  status('waitMessage','AUTHENTICATED CANDIDATE : '+user.name+' · HALL TICKET : '+user.ht);
-}
-function renderPaper(){
-  const box=$('readingPaperPreview'); if(!box || box.dataset.rendered==='yes') return;
-  box.replaceChildren(); let last=0;
-  questions.forEach(q=>{
-    if(q.section!==last){last=q.section;const h=document.createElement('div');h.className='paper-part';h.textContent=q.sectionTitle;box.append(h)}
-    const a=document.createElement('article');a.className='paper-question';
-    const p=document.createElement('strong');p.textContent=q.id+'. '+q.prompt;a.append(p);
-    q.options.forEach(o=>{const x=document.createElement('span');x.className='paper-option';x.textContent=o.label;a.append(x)});
-    box.append(a);
-  }); box.dataset.rendered='yes';
-}
-function updateReading(now){
-  showOnly('readingPanel');renderPaper();
-  $('readingTimer').textContent=clock(WRITING_AT-now);
-  $('readingProgress').style.width=Math.max(0,Math.min(100,(now-READING_AT)/(WRITING_AT-READING_AT)*100))+'%';
-}
-function renderNav(){
-  const box=$('questionNav');box.replaceChildren();
-  questions.forEach((q,i)=>{
-    const b=document.createElement('button');b.type='button';b.className='secondary';
-    b.textContent='QUESTION '+q.id+(response[q.id]?'  ✓':'');
-    if(response[q.id])b.classList.add('answered');
-    if(i===current)b.style.outline='3px solid var(--gold)';
-    b.addEventListener('click',()=>{current=i;renderQuestion();window.scrollTo({top:0,behavior:'smooth'})});
-    box.append(b);
-  });
-}
-function renderQuestion(){
-  const q=questions[current];if(!q)return;
-  $('partPill').textContent='SECTION '+q.section;
-  $('qCount').textContent=`QUESTION ${current+1} OF ${questions.length} · ${q.marks} MARKS`;
-  $('partName').textContent=q.sectionTitle+' · '+q.subject;
-  $('questionText').textContent=q.id+'. '+q.prompt;
-  const area=$('answerArea');area.replaceChildren();
-  q.options.forEach(o=>{
-    const label=document.createElement('label');label.className='option';
-    const input=document.createElement('input');input.type='radio';input.name='answer';input.value=o.value;input.checked=response[q.id]===o.value;
-    input.addEventListener('change',()=>{response[q.id]=o.value;saveRecord();renderNav();status('saveState','RESPONSE SAVED.')});
-    const span=document.createElement('span');span.textContent=o.label;label.append(input,span);area.append(label);
-  });
-  $('prevBtn').disabled=current===0;
-  $('nextBtn').textContent=current===questions.length-1?'REVIEW LAST QUESTION':'NEXT QUESTION →';
-  $('examProgress').style.width=((current+1)/questions.length*100)+'%';
-  renderNav();
-}
-function finishExam(auto){
-  if(submitted)return;
-  submitted=true;saveRecord();
-  showOnly('donePanel');
-  status('doneTitle',auto?'WRITING TIME EXPIRED':'RESPONSE SUBMITTED');
-  status('doneMessage','YOUR RESPONSE HAS BEEN LOCKED THE CISCE SERVER. PLEASE NOTE THAT THIS PORTAL TRANSMITS RESULTS TO A CENTRAL SERVER.');
-  const count=questions.filter(q=>!!response[q.id]).length;
-  const score=questions.reduce((n,q)=>n+(response[q.id]===q.answerKey?q.marks:0),0);
-  status('receipt','HALL TICKET : '+user.ht+' · ANSWERED : '+count+'/'+questions.length+' · PROVISIONAL SCORE : '+score+'/'+questions.reduce((n,q)=>n+q.marks,0));
-}
-function updateSchedule(){
   const now=Date.now();
-  if(now>=WRITING_END){closePortal();return}
-  if(now<LOGIN_AT){updateGate(now);return}
-  hide('preExamPanel');
-  if(!user){showOnly('authPanel');return}
-  if(submitted){showOnly('donePanel');return}
-  if(now<READING_AT){updateWait(now);return}
-  if(now<WRITING_AT){updateReading(now);return}
-  if(showOnly('examPanel'))renderQuestion();
-  $('writingTimer').textContent=clock(WRITING_END-now);
-  const submit=$('submitBtn');submit.disabled=now<MANUAL_SUBMIT_AT;
-  submit.textContent=now<MANUAL_SUBMIT_AT?'SUBMISSION OPENS AT 11:00 A.M.':'FINAL SUBMISSION';
-  if(!writingStartedAt)writingStartedAt=WRITING_AT;
+  $('openingDateText').textContent='⭕ OPENING : '+formatIST(OPEN_MS)+' ⭕ CLOSING : '+formatIST(CLOSE_MS);
+  $('closingDateText').textContent='⭕ PORTAL CLOSED ON : '+formatIST(CLOSE_MS);
+  if(now<OPEN_MS){
+    currentCandidate=null;
+    showOnly('openingPanel');
+    $('gateCaption').textContent='RESULTS PORTAL OPENS IN';
+    $('gateTimer').textContent=countdown(OPEN_MS-now);
+  }else if(now<CLOSE_MS){
+    if($('resultPanel').classList.contains('hidden')) showOnly('authPanel');
+  }else{
+    currentCandidate=null;
+    showOnly('closedPanel');
+  }
+}
+function validDate(value){
+  const match=/^(\d{2})\/(\d{2})\/(\d{4})$/.exec(value);
+  if(!match)return false;
+  const d=Number(match[1]),m=Number(match[2]),y=Number(match[3]);
+  const date=new Date(y,m-1,d);
+  return date.getFullYear()===y&&date.getMonth()===m-1&&date.getDate()===d;
+}
+function renderResult(candidate,marks){
+  const grade=marks>=90?'A':marks>=80?'B':marks>=70?'C':marks>=60?'D':marks>=50?'E':marks>=40?'P':'F';
+  $('resultCandidate').textContent='CANDIDATE : '+candidate.name+' · HALL TICKET : '+candidate.ht;
+  $('resultMarks').textContent=Number(marks).toFixed(2);
+  $('resultPercentage').textContent=Number(marks).toFixed(2)+'%';
+  $('resultGrade').textContent=grade;
+  $('resultReference').textContent='NX27-'+candidate.ht.slice(-8);
+  showOnly('resultPanel');
 }
 function login(){
+  updatePortal();
   const now=Date.now();
-  if(now<LOGIN_AT){status('authStatus','CANDIDATE LOGIN OPENS AT 9:40 A.M. IST.');return}
-  if(now>=WRITING_END){closePortal();return}
-  const ht=$('hallTicket').value.trim(),dob=$('dobPassword').value.trim(),email=$('candidateEmail').value.trim();
-  if(!/^\d{12}$/.test(ht)){status('authStatus','ENTER A VALID 12-DIGIT HALL TICKET NUMBER.');return}
-  if(!validDate(dob)){status('authStatus','ENTER DATE OF BIRTH IN DD/MM/YYYY FORMAT.');return}
-  const candidate=CANDIDATES.find(c=>c.ht===ht&&c.dob===dob);
-  if(!candidate){status('authStatus','INVALID CANDIDATE CREDENTIALS.');return}
-  const existing=readRecord(ht);
-  if(existing && (existing.submitted || Object.keys(existing.answers||{}).length || existing.updatedAt)){
-    status('authStatus','THIS CANDIDATE HAS ALREADY USED THE EXAMINATION LOGIN ON THIS BROWSER. DUPLICATE LOGIN IS BLOCKED.');return;
-  }
-  const active=localStorage.getItem(LOCK+ht);
-  if(active==='used'){status('authStatus','THIS CANDIDATE HAS ALREADY USED THE EXAMINATION LOGIN ON THIS BROWSER. DUPLICATE LOGIN IS BLOCKED.');return}
-  localStorage.setItem(LOCK+ht,'used');
-  localStorage.setItem(recordKey(ht),JSON.stringify({candidate:{ht:ht,name:candidate.name},answers:{},submitted:false,updatedAt:Date.now(),email:email}));
-  if(lockChannel)lockChannel.postMessage({type:'locked',ht});
-  user={ht:ht,name:candidate.name};candidateEmail=email;response={};current=0;submitted=false;
-  status('welcomeTitle','WELCOME, '+user.name);
-  status('accountEmail','HALL TICKET NUMBER : '+user.ht);
-  updateSchedule();
-}
-function submit(){
-  if(Date.now()<MANUAL_SUBMIT_AT){alert('MANUAL SUBMISSION OPENS AT 11:00 A.M. IST.');return}
-  const n=questions.filter(q=>!!response[q.id]).length;
-  if(confirm('YOU HAVE ANSWERED '+n+' OF '+questions.length+' QUESTIONS. SUBMIT AND LOCK YOUR RESPONSE?'))finishExam(false);
+  if(now<OPEN_MS||now>=CLOSE_MS){$('authStatus').textContent='RESULTS PORTAL ACCESS IS NOT CURRENTLY AVAILABLE.';updatePortal();return;}
+  const ht=$('hallTicket').value.trim();
+  const dob=$('dobPassword').value.trim();
+  if(!/^\d{12}$/.test(ht)){$('authStatus').textContent='PLEASE ENTER A VALID 12-DIGIT HALL TICKET NUMBER.';$('hallTicket').focus();return;}
+  if(!validDate(dob)){$('authStatus').textContent='PLEASE ENTER THE DATE OF BIRTH IN DD/MM/YYYY FORMAT.';$('dobPassword').focus();return;}
+  const candidate=CANDIDATES.find(item=>item.ht===ht&&item.dob===dob);
+  if(!candidate){$('authStatus').textContent='INVALID DETAILS. PLEASE CHECK THE HALL TICKET NUMBER AND DATE OF BIRTH.';return;}
+  const marks=final_RESULTS[candidate.ht];
+  if(!Number.isFinite(marks)||marks<0||marks>100){$('authStatus').textContent='A VALID FINAL RESULT IS NOT CONFIGURED FOR THIS CANDIDATE. PLEASE CONTACT THE EXAMINATION ADMINISTRATOR.';return;}
+  currentCandidate=candidate;
+  renderResult(candidate,marks);
 }
 $('loginBtn').addEventListener('click',login);
-$('hallTicket').addEventListener('input',e=>e.target.value=e.target.value.replace(/\D/g,'').slice(0,12));
-$('dobPassword').addEventListener('input',e=>{const d=e.target.value.replace(/\D/g,'').slice(0,8);e.target.value=d.length>4?d.slice(0,2)+'/'+d.slice(2,4)+'/'+d.slice(4):d.length>2?d.slice(0,2)+'/'+d.slice(2):d});
-$('hallTicket').addEventListener('keydown',e=>{if(e.key==='Enter')$('dobPassword').focus()});
-$('dobPassword').addEventListener('keydown',e=>{if(e.key==='Enter')login()});
-$('prevBtn').addEventListener('click',()=>{if(current>0){current--;renderQuestion()}});
-$('nextBtn').addEventListener('click',()=>{if(current<questions.length-1){current++;renderQuestion()}});
-$('submitBtn').addEventListener('click',submit);
-if(lockChannel)lockChannel.onmessage=e=>{if(e.data?.type==='locked'&&user&&e.data.ht===user.ht){status('saveState','THIS CANDIDATE SESSION IS ACTIVE IN ANOTHER TAB. PLEASE USE THE ORIGINAL TAB.')}};
-window.addEventListener('storage',e=>{if(e.key===LOCK+user?.ht&&user&&e.newValue!=='used'){closePortal()}});
-function startSchedule(){updateSchedule();scheduleInterval=setInterval(updateSchedule,500)}
-startSchedule();
+$('resultSignoutBtn')?.addEventListener('click',()=>{currentCandidate=null;$('hallTicket').value='';$('dobPassword').value='';showOnly('authPanel');$('authStatus').textContent='YOU HAVE BEEN SIGNED OUT OF THE RESULTS PORTAL.';});
+$('hallTicket').addEventListener('input',e=>{e.target.value=e.target.value.replace(/\D/g,'').slice(0,12);});
+$('dobPassword').addEventListener('input',e=>{
+  const digits=e.target.value.replace(/\D/g,'').slice(0,8);
+  e.target.value=digits.length>4?digits.slice(0,2)+'/'+digits.slice(2,4)+'/'+digits.slice(4):digits.length>2?digits.slice(0,2)+'/'+digits.slice(2):digits;
+});
+$('hallTicket').addEventListener('keydown',e=>{if(e.key==='Enter')$('dobPassword').focus();});
+$('dobPassword').addEventListener('keydown',e=>{if(e.key==='Enter')login();});
+// Enforce the closing time even when a candidate has already opened a result.
+updatePortal();
+scheduleTimer=setInterval(updatePortal,1000);
+window.addEventListener('pageshow',updatePortal);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)updatePortal();});
 </script>
- </body>
+</body>
 </html>
